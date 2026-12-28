@@ -1,0 +1,6986 @@
+[
+  {
+    "name": "Камень",
+    "id": "stone",
+    "image": "/items-icons/Stone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Кирпич",
+    "id": "bricks",
+    "image": "/items-icons/Bricks.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Гранит",
+    "id": "granite",
+    "image": "/items-icons/Granite.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный гранит",
+    "id": "polished_granite",
+    "image": "/items-icons/Polished_Granite.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Диорит",
+    "id": "diorite",
+    "image": "/items-icons/Diorite.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный диорит",
+    "id": "polished_diorite",
+    "image": "/items-icons/Polished_Diorite.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Андезит",
+    "id": "andesite",
+    "image": "/items-icons/Andesite.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный андезит",
+    "id": "polished_andesite",
+    "image": "/items-icons/Polished_Andesite.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глубинный сланец",
+    "id": "deepslate",
+    "image": "/items-icons/Deepslate.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Колотый глубинный сланец",
+    "id": "cobbled_deepslate",
+    "image": "/items-icons/Cobbled_Deepslate.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный глубинный сланец",
+    "id": "polished_deepslate",
+    "image": "/items-icons/Polished_Deepslate.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Кальцит",
+    "id": "calcite",
+    "image": "/items-icons/Calcite.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Туф",
+    "id": "tuff",
+    "image": "/items-icons/Tuff.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный туф",
+    "id": "polished_tuff",
+    "image": "/items-icons/Polished_Tuff.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сера",
+    "id": "sulfur",
+    "image": "/items-icons/Sulfur.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Активная сера",
+    "id": "potent_sulfur",
+    "image": "/items-icons/Potent_Sulfur.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированная сера",
+    "id": "polished_sulfur",
+    "image": "/items-icons/Polished_Sulfur.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серные кирпичи",
+    "id": "sulfur_bricks",
+    "image": "/items-icons/Sulfur_Bricks.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Киноварь",
+    "id": "cinnabar",
+    "image": "/items-icons/Cinnabar.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированная киноварь",
+    "id": "polished_cinnabar",
+    "image": "/items-icons/Polished_Cinnabar.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Натёчный камень",
+    "id": "dripstone_block",
+    "image": "/items-icons/Dripstone_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Дёрн",
+    "id": "grass_block",
+    "image": "/items-icons/Grass_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Земля",
+    "id": "dirt",
+    "image": "/items-icons/Dirt.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Каменистая земля",
+    "id": "coarse_dirt",
+    "image": "/items-icons/Coarse_Dirt.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Подзол",
+    "id": "podzol",
+    "image": "/items-icons/Podzol.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Корнистая земля",
+    "id": "rooted_dirt",
+    "image": "/items-icons/Rooted_Dirt.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Грязь",
+    "id": "mud",
+    "image": "/items-icons/Mud.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Багровый нилий",
+    "id": "crimson_nylium",
+    "image": "/items-icons/Crimson_Nylium.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Искажённый нилий",
+    "id": "warped_nylium",
+    "image": "/items-icons/Warped_Nylium.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Булыжник",
+    "id": "cobblestone",
+    "image": "/items-icons/Cobblestone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец дуба",
+    "id": "oak_sapling",
+    "image": "/items-icons/Oak_Sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец ели",
+    "id": "spruce_sapling",
+    "image": "/items-icons/Spruce_Sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец берёзы",
+    "id": "birch_sapling",
+    "image": "/items-icons/Birch_Sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец тропического дерева",
+    "id": "jungle_sapling",
+    "image": "/items-icons/Jungle_Sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец акации",
+    "id": "acacia_sapling",
+    "image": "/items-icons/Acacia_Sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец вишни",
+    "id": "cherry_sapling",
+    "image": "/items-icons/Cherry_Sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец тёмного дуба",
+    "id": "dark_oak_sapling",
+    "image": "/items-icons/Dark_Oak_Sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саженец бледного дуба",
+    "id": "pale_oak_sapling",
+    "image": "/items-icons/pale_oak_sapling.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мангровый отросток",
+    "id": "mangrove_propagule",
+    "image": "/items-icons/Mangrove_Propagule.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Песок",
+    "id": "sand",
+    "image": "/items-icons/Sand.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красный песок",
+    "id": "red_sand",
+    "image": "/items-icons/Red_Sand.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Гравий",
+    "id": "gravel",
+    "image": "/items-icons/Gravel.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Угольная руда",
+    "id": "coal_ore",
+    "image": "/items-icons/Coal_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Угленосный глубинный сланец",
+    "id": "deepslate_coal_ore",
+    "image": "/items-icons/Deepslate_Coal_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Железная руда",
+    "id": "iron_ore",
+    "image": "/items-icons/Iron_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Железоносный глубинный сланец",
+    "id": "deepslate_iron_ore",
+    "image": "/items-icons/Deepslate_Iron_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Медная руда",
+    "id": "copper_ore",
+    "image": "/items-icons/Copper_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Меденосный глубинный сланец",
+    "id": "deepslate_copper_ore",
+    "image": "/items-icons/Deepslate_Copper_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Золотая руда",
+    "id": "gold_ore",
+    "image": "/items-icons/Gold_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Золотоносный глубинный сланец",
+    "id": "deepslate_gold_ore",
+    "image": "/items-icons/Deepslate_Gold_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Редстоуновая руда",
+    "id": "redstone_ore",
+    "image": "/items-icons/Redstone_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Редстоуноносный глубинный сланец",
+    "id": "deepslate_redstone_ore",
+    "image": "/items-icons/Deepslate_Redstone_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Изумрудная руда",
+    "id": "emerald_ore",
+    "image": "/items-icons/Emerald_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Изумрудоносный глубинный сланец",
+    "id": "deepslate_emerald_ore",
+    "image": "/items-icons/Deepslate_Emerald_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Лазуритовая руда",
+    "id": "lapis_ore",
+    "image": "/items-icons/Lapis_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Лазуритоносный глубинный сланец",
+    "id": "deepslate_lapis_ore",
+    "image": "/items-icons/Deepslate_Lapis_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Алмазная руда",
+    "id": "diamond_ore",
+    "image": "/items-icons/Diamond_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Алмазоносный глубинный сланец",
+    "id": "deepslate_diamond_ore",
+    "image": "/items-icons/Deepslate_Diamond_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Незерская золотая руда",
+    "id": "nether_gold_ore",
+    "image": "/items-icons/Nether_Gold_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Руда незерского кварца",
+    "id": "nether_quartz_ore",
+    "image": "/items-icons/Nether_Quartz_Ore.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Древние обломки",
+    "id": "ancient_debris",
+    "image": "/items-icons/Ancient_Debris.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Угольный блок",
+    "id": "coal_block",
+    "image": "/items-icons/Coal_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Блок рудного железа",
+    "id": "raw_iron_block",
+    "image": "/items-icons/Raw_Iron_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Блок рудной меди",
+    "id": "raw_copper_block",
+    "image": "/items-icons/Raw_Copper_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Блок рудного золота",
+    "id": "raw_gold_block",
+    "image": "/items-icons/Raw_Gold_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Аметистовый блок",
+    "id": "amethyst_block",
+    "image": "/items-icons/Amethyst_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Железный блок",
+    "id": "iron_block",
+    "image": "/items-icons/Iron_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Медный блок",
+    "id": "copper_block",
+    "image": "/items-icons/Waxed_Copper_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Потемневший медный блок",
+    "id": "exposed_copper",
+    "image": "/items-icons/Exposed_Copper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Состаренный медный блок",
+    "id": "weathered_copper",
+    "image": "/items-icons/Weathered_Copper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Окисленный медный блок",
+    "id": "oxidized_copper",
+    "image": "/items-icons/Oxidized_Copper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вощёный медный блок",
+    "id": "waxed_copper_block",
+    "image": "/items-icons/Waxed_Copper_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вощёный потемневший медный блок",
+    "id": "waxed_exposed_copper",
+    "image": "/items-icons/Waxed_Exposed_Copper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вощёный состаренный медный блок",
+    "id": "waxed_weathered_copper",
+    "image": "/items-icons/Waxed_Weathered_Copper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вощёный окисленный медный блок",
+    "id": "waxed_oxidized_copper",
+    "image": "/items-icons/Waxed_Oxidized_Copper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Золотой блок",
+    "id": "gold_block",
+    "image": "/items-icons/Gold_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Алмазный блок",
+    "id": "diamond_block",
+    "image": "/items-icons/Diamond_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Незеритовый блок",
+    "id": "netherite_block",
+    "image": "/items-icons/Netherite_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Дубовое бревно",
+    "id": "oak_log",
+    "image": "/items-icons/Oak_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Еловое бревно",
+    "id": "spruce_log",
+    "image": "/items-icons/Spruce_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Берёзовое бревно",
+    "id": "birch_log",
+    "image": "/items-icons/Birch_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бревно тропического дерева",
+    "id": "jungle_log",
+    "image": "/items-icons/Jungle_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Акациевое бревно",
+    "id": "acacia_log",
+    "image": "/items-icons/Acacia_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вишнёвое бревно",
+    "id": "cherry_log",
+    "image": "/items-icons/Cherry_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бревно бледного дуба",
+    "id": "pale_oak_log",
+    "image": "/items-icons/Pale_Oak_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бревно тёмного дуба",
+    "id": "dark_oak_log",
+    "image": "/items-icons/Dark_Oak_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мангровое бревно",
+    "id": "mangrove_log",
+    "image": "/items-icons/Mangrove_Log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мангровые корни",
+    "id": "mangrove_roots",
+    "image": "/items-icons/Mangrove_Roots.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Грязные мангровые корни",
+    "id": "muddy_mangrove_roots",
+    "image": "/items-icons/Muddy_Mangrove_Roots.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Багровый стебель",
+    "id": "crimson_stem",
+    "image": "/items-icons/Crimson_Stem.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Искажённый стебель",
+    "id": "warped_stem",
+    "image": "/items-icons/Warped_Stem.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок бамбука",
+    "id": "bamboo_block",
+    "image": "/items-icons/Bamboo_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Дубовые листья",
+    "id": "oak_leaves",
+    "image": "/items-icons/Oak_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Хвоя",
+    "id": "spruce_leaves",
+    "image": "/items-icons/Spruce_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Берёзовые листья",
+    "id": "birch_leaves",
+    "image": "/items-icons/Birch_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Листья тропического дерева",
+    "id": "jungle_leaves",
+    "image": "/items-icons/Jungle_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Листья акации",
+    "id": "acacia_leaves",
+    "image": "/items-icons/Acacia_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вишнёвые листья",
+    "id": "cherry_leaves",
+    "image": "/items-icons/Cherry_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Листья тёмного дуба",
+    "id": "dark_oak_leaves",
+    "image": "/items-icons/Dark_Oak_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Листья бледного дуба",
+    "id": "pale_oak_leaves",
+    "image": "/items-icons/Pale_Oak_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мангровые листья",
+    "id": "mangrove_leaves",
+    "image": "/items-icons/Mangrove_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Листья азалии",
+    "id": "azalea_leaves",
+    "image": "/items-icons/Azalea_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Листья цветущей азалии",
+    "id": "flowering_azalea_leaves",
+    "image": "/items-icons/Flowering_Azalea_Leaves.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Губка",
+    "id": "sponge",
+    "image": "/items-icons/Sponge.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Стекло",
+    "id": "glass",
+    "image": "/items-icons/Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Тонированное стекло",
+    "id": "tinted_glass",
+    "image": "/items-icons/Tinted_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лазуритовый блок",
+    "id": "lapis_block",
+    "image": "/items-icons/Lapis_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Песчаник",
+    "id": "sandstone",
+    "image": "/items-icons/Sandstone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Паутина",
+    "id": "cobweb",
+    "image": "/items-icons/Cobweb.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Низкая трава",
+    "id": "short_grass",
+    "image": "/items-icons/Short_Grass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Папоротник",
+    "id": "fern",
+    "image": "/items-icons/Fern.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Куст",
+    "id": "bush",
+    "image": "/items-icons/bush.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Азалия",
+    "id": "azalea",
+    "image": "/items-icons/Azalea.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Цветущая азалия",
+    "id": "flowering_azalea",
+    "image": "/items-icons/Flowering_Azalea.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый куст",
+    "id": "dead_bush",
+    "image": "/items-icons/Dead_Bush.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Куст со светлячками",
+    "id": "firefly_bush",
+    "image": "/items-icons/firefly_bush.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Низкая сухая трава",
+    "id": "short_dry_grass",
+    "image": "/items-icons/short_dry_grass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Высокая сухая трава",
+    "id": "tall_dry_grass",
+    "image": "/items-icons/tall_dry_grass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Морская трава",
+    "id": "seagrass",
+    "image": "/items-icons/Seagrass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Морской огурец",
+    "id": "sea_pickle",
+    "image": "/items-icons/Sea_Pickle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белая шерсть",
+    "id": "white_wool",
+    "image": "/items-icons/White_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевая шерсть",
+    "id": "orange_wool",
+    "image": "/items-icons/Orange_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурная шерсть",
+    "id": "magenta_wool",
+    "image": "/items-icons/Magenta_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубая шерсть",
+    "id": "light_blue_wool",
+    "image": "/items-icons/Light_Blue_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтая шерсть",
+    "id": "yellow_wool",
+    "image": "/items-icons/Yellow_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовая шерсть",
+    "id": "lime_wool",
+    "image": "/items-icons/Lime_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовая шерсть",
+    "id": "pink_wool",
+    "image": "/items-icons/Pink_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серая шерсть",
+    "id": "gray_wool",
+    "image": "/items-icons/Gray_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серая шерсть",
+    "id": "light_gray_wool",
+    "image": "/items-icons/Light_Gray_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовая шерсть",
+    "id": "cyan_wool",
+    "image": "/items-icons/Cyan_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовая шерсть",
+    "id": "purple_wool",
+    "image": "/items-icons/Purple_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синяя шерсть",
+    "id": "blue_wool",
+    "image": "/items-icons/Blue_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневая шерсть",
+    "id": "brown_wool",
+    "image": "/items-icons/Brown_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёная шерсть",
+    "id": "green_wool",
+    "image": "/items-icons/Green_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красная шерсть",
+    "id": "red_wool",
+    "image": "/items-icons/Red_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрная шерсть",
+    "id": "black_wool",
+    "image": "/items-icons/Black_Wool.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Одуванчик",
+    "id": "dandelion",
+    "image": "/items-icons/Dandelion.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Золотой одуванчик",
+    "id": "golden_dandelion",
+    "image": "/items-icons/golden_dandelion.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Раскрытая глазалия",
+    "id": "open_eyeblossom",
+    "image": "/items-icons/open_eyeblossom.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Закрытая глазалия",
+    "id": "closed_eyeblossom",
+    "image": "/items-icons/closed_eyeblossom.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мак",
+    "id": "poppy",
+    "image": "/items-icons/Poppy.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синяя орхидея",
+    "id": "blue_orchid",
+    "image": "/items-icons/Blue_Orchid.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лук-батун",
+    "id": "allium",
+    "image": "/items-icons/Allium.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Хаустония серая",
+    "id": "azure_bluet",
+    "image": "/items-icons/Azure_Bluet.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красный тюльпан",
+    "id": "red_tulip",
+    "image": "/items-icons/Red_Tulip.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевый тюльпан",
+    "id": "orange_tulip",
+    "image": "/items-icons/Orange_Tulip.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белый тюльпан",
+    "id": "white_tulip",
+    "image": "/items-icons/White_Tulip.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовый тюльпан",
+    "id": "pink_tulip",
+    "image": "/items-icons/Pink_Tulip.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ромашка",
+    "id": "oxeye_daisy",
+    "image": "/items-icons/Oxeye_Daisy.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синий василёк",
+    "id": "cornflower",
+    "image": "/items-icons/Cornflower.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ландыш",
+    "id": "lily_of_the_valley",
+    "image": "/items-icons/Lily_Of_The_Valley.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Роза визера",
+    "id": "wither_rose",
+    "image": "/items-icons/Wither_Rose.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Факельник",
+    "id": "torchflower",
+    "image": "/items-icons/Torchflower.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Кувшинница",
+    "id": "pitcher_plant",
+    "image": "/items-icons/Pitcher_Plant.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Спороцвет",
+    "id": "spore_blossom",
+    "image": "/items-icons/Spore_Blossom.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневый гриб",
+    "id": "brown_mushroom",
+    "image": "/items-icons/Brown_Mushroom.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красный гриб",
+    "id": "red_mushroom",
+    "image": "/items-icons/Red_Mushroom.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Багровый гриб",
+    "id": "crimson_fungus",
+    "image": "/items-icons/Crimson_Fungus.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Искажённый гриб",
+    "id": "warped_fungus",
+    "image": "/items-icons/Warped_Fungus.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Багровые корни",
+    "id": "crimson_roots",
+    "image": "/items-icons/Crimson_Roots.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Искажённые корни",
+    "id": "warped_roots",
+    "image": "/items-icons/Warped_Roots.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Незерские ростки",
+    "id": "nether_sprouts",
+    "image": "/items-icons/Nether_Sprouts.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Плакучая лоза",
+    "id": "weeping_vines",
+    "image": "/items-icons/Weeping_Vines.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вьющаяся лоза",
+    "id": "twisting_vines",
+    "image": "/items-icons/Twisting_Vines.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сахарный тростник",
+    "id": "sugar_cane",
+    "image": "/items-icons/Sugar_Cane.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ламинария",
+    "id": "kelp",
+    "image": "/items-icons/Kelp.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Розовые лепестки",
+    "id": "pink_petals",
+    "image": "/items-icons/Pink_Petals.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полевые цветы",
+    "id": "wildflowers",
+    "image": "/items-icons/wildflowers.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сухие листья",
+    "id": "leaf_litter",
+    "image": "/items-icons/leaf_litter.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Моховой ковёр",
+    "id": "moss_carpet",
+    "image": "/items-icons/Moss_Carpet.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок мха",
+    "id": "moss_block",
+    "image": "/items-icons/Moss_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бледный моховой ковёр",
+    "id": "pale_moss_carpet",
+    "image": "/items-icons/Pale_Moss_Carpet.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Свисающий бледный мох",
+    "id": "pale_hanging_moss",
+    "image": "/items-icons/Pale_Hanging_Moss.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок бледного мха",
+    "id": "pale_moss_block",
+    "image": "/items-icons/Pale_Moss_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Свисающие корни",
+    "id": "hanging_roots",
+    "image": "/items-icons/Hanging_Roots.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Большая бросянка",
+    "id": "big_dripleaf",
+    "image": "/items-icons/Big_Dripleaf.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Маленькая бросянка",
+    "id": "small_dripleaf",
+    "image": "/items-icons/Small_Dripleaf.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бамбук",
+    "id": "bamboo",
+    "image": "/items-icons/Bamboo.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Узорчатая ваза",
+    "id": "decorated_pot",
+    "image": "/items-icons/Decorated_Pot.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Замшелый булыжник",
+    "id": "mossy_cobblestone",
+    "image": "/items-icons/Mossy_Cobblestone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Обсидиан",
+    "id": "obsidian",
+    "image": "/items-icons/Obsidian.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Стержень Энда",
+    "id": "end_rod",
+    "image": "/items-icons/End_Rod.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Хорус",
+    "id": "chorus_plant",
+    "image": "/items-icons/Chorus_Plant.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Цветок хоруса",
+    "id": "chorus_flower",
+    "image": "/items-icons/Chorus_Flower.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпур",
+    "id": "purpur_block",
+    "image": "/items-icons/Purpur_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лёд",
+    "id": "ice",
+    "image": "/items-icons/Ice.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок снега",
+    "id": "snow_block",
+    "image": "/items-icons/Snow_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Кактус",
+    "id": "cactus",
+    "image": "/items-icons/Cactus.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Цветок кактуса",
+    "id": "cactus_flower",
+    "image": "/items-icons/cactus_flower.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глина",
+    "id": "clay",
+    "image": "/items-icons/Clay.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Тыква",
+    "id": "pumpkin",
+    "image": "/items-icons/Pumpkin.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Незерак",
+    "id": "netherrack",
+    "image": "/items-icons/Netherrack.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Песок душ",
+    "id": "soul_sand",
+    "image": "/items-icons/Soul_Sand.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Почва душ",
+    "id": "soul_soil",
+    "image": "/items-icons/Soul_Soil.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Базальт",
+    "id": "basalt",
+    "image": "/items-icons/Basalt.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светокамень",
+    "id": "glowstone",
+    "image": "/items-icons/Glowstone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Плотная грязь",
+    "id": "packed_mud",
+    "image": "/items-icons/Packed_Mud.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Саманные кирпичи",
+    "id": "mud_bricks",
+    "image": "/items-icons/Mud_Bricks.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глубинносланцевые кирпичи",
+    "id": "deepslate_bricks",
+    "image": "/items-icons/Deepslate_Bricks.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок коричневого гриба",
+    "id": "brown_mushroom_block",
+    "image": "/items-icons/Brown_Mushroom_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок красного гриба",
+    "id": "red_mushroom_block",
+    "image": "/items-icons/Red_Mushroom_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ножка гриба",
+    "id": "mushroom_stem",
+    "image": "/items-icons/Mushroom_Stem.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Арбуз",
+    "id": "melon",
+    "image": "/items-icons/Melon.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лианы",
+    "id": "vine",
+    "image": "/items-icons/Vine.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светящийся лишайник",
+    "id": "glow_lichen",
+    "image": "/items-icons/Glow_Lichen.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сгусток смолы",
+    "id": "resin_clump",
+    "image": "/items-icons/resin_clump.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Смоляной блок",
+    "id": "resin_block",
+    "image": "/items-icons/Resin_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Смоляные кирпичи",
+    "id": "resin_bricks",
+    "image": "/items-icons/Resin_Bricks.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мицелий",
+    "id": "mycelium",
+    "image": "/items-icons/Mycelium.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Кувшинка",
+    "id": "lily_pad",
+    "image": "/items-icons/Lily_Pad.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Скалк",
+    "id": "sculk",
+    "image": "/items-icons/Sculk.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Скалковая жила",
+    "id": "sculk_vein",
+    "image": "/items-icons/Sculk_Vein.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Скалковый катализатор",
+    "id": "sculk_catalyst",
+    "image": "/items-icons/Sculk_Catalyst.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Скалковый крикун",
+    "id": "sculk_shrieker",
+    "image": "/items-icons/Sculk_Shrieker.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Эндерняк",
+    "id": "end_stone",
+    "image": "/items-icons/End_Stone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Эндер-сундук",
+    "id": "ender_chest",
+    "image": "/items-icons/Ender_Chest.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Изумрудный блок",
+    "id": "emerald_block",
+    "image": "/items-icons/Emerald_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Маяк",
+    "id": "beacon",
+    "image": "/items-icons/Beacon.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Кварцевый блок",
+    "id": "quartz_block",
+    "image": "/items-icons/Quartz_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белая керамика",
+    "id": "white_terracotta",
+    "image": "/items-icons/White_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевая керамика",
+    "id": "orange_terracotta",
+    "image": "/items-icons/Orange_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурная керамика",
+    "id": "magenta_terracotta",
+    "image": "/items-icons/Magenta_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубая керамика",
+    "id": "light_blue_terracotta",
+    "image": "/items-icons/Light_Blue_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтая керамика",
+    "id": "yellow_terracotta",
+    "image": "/items-icons/Yellow_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовая керамика",
+    "id": "lime_terracotta",
+    "image": "/items-icons/Lime_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовая керамика",
+    "id": "pink_terracotta",
+    "image": "/items-icons/Pink_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серая керамика",
+    "id": "gray_terracotta",
+    "image": "/items-icons/Gray_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серая керамика",
+    "id": "light_gray_terracotta",
+    "image": "/items-icons/Light_Gray_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовая керамика",
+    "id": "cyan_terracotta",
+    "image": "/items-icons/Cyan_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовая керамика",
+    "id": "purple_terracotta",
+    "image": "/items-icons/Purple_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синяя керамика",
+    "id": "blue_terracotta",
+    "image": "/items-icons/Blue_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневая керамика",
+    "id": "brown_terracotta",
+    "image": "/items-icons/Brown_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёная керамика",
+    "id": "green_terracotta",
+    "image": "/items-icons/Green_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красная керамика",
+    "id": "red_terracotta",
+    "image": "/items-icons/Red_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрная керамика",
+    "id": "black_terracotta",
+    "image": "/items-icons/Black_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сноп сена",
+    "id": "hay_block",
+    "image": "/items-icons/Hay_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Терракота",
+    "id": "terracotta",
+    "image": "/items-icons/Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Плотный лёд",
+    "id": "packed_ice",
+    "image": "/items-icons/Packed_Ice.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Подсолнух",
+    "id": "sunflower",
+    "image": "/items-icons/Sunflower.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сирень",
+    "id": "lilac",
+    "image": "/items-icons/Lilac.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовый куст",
+    "id": "rose_bush",
+    "image": "/items-icons/Rose_Bush.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пион",
+    "id": "peony",
+    "image": "/items-icons/Peony.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Высокая трава",
+    "id": "tall_grass",
+    "image": "/items-icons/Tall_Grass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Раскидистый папоротник",
+    "id": "large_fern",
+    "image": "/items-icons/Large_Fern.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белое стекло",
+    "id": "white_stained_glass",
+    "image": "/items-icons/White_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевое стекло",
+    "id": "orange_stained_glass",
+    "image": "/items-icons/Orange_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурное стекло",
+    "id": "magenta_stained_glass",
+    "image": "/items-icons/Magenta_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубое стекло",
+    "id": "light_blue_stained_glass",
+    "image": "/items-icons/Light_Blue_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтое стекло",
+    "id": "yellow_stained_glass",
+    "image": "/items-icons/Yellow_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовое стекло",
+    "id": "lime_stained_glass",
+    "image": "/items-icons/Lime_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовое стекло",
+    "id": "pink_stained_glass",
+    "image": "/items-icons/Pink_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серое стекло",
+    "id": "gray_stained_glass",
+    "image": "/items-icons/Gray_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серое стекло",
+    "id": "light_gray_stained_glass",
+    "image": "/items-icons/Light_Gray_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовое стекло",
+    "id": "cyan_stained_glass",
+    "image": "/items-icons/Cyan_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовое стекло",
+    "id": "purple_stained_glass",
+    "image": "/items-icons/Purple_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синее стекло",
+    "id": "blue_stained_glass",
+    "image": "/items-icons/Blue_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневое стекло",
+    "id": "brown_stained_glass",
+    "image": "/items-icons/Brown_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёное стекло",
+    "id": "green_stained_glass",
+    "image": "/items-icons/Green_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красное стекло",
+    "id": "red_stained_glass",
+    "image": "/items-icons/Red_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрное стекло",
+    "id": "black_stained_glass",
+    "image": "/items-icons/Black_Stained_Glass.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Призмарин",
+    "id": "prismarine",
+    "image": "/items-icons/Prismarine.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Призмариновые кирпичи",
+    "id": "prismarine_bricks",
+    "image": "/items-icons/Prismarine_Bricks.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Тёмный призмарин",
+    "id": "dark_prismarine",
+    "image": "/items-icons/Dark_Prismarine.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Морской фонарь",
+    "id": "sea_lantern",
+    "image": "/items-icons/Sea_Lantern.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красный песчаник",
+    "id": "red_sandstone",
+    "image": "/items-icons/Red_Sandstone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Магма",
+    "id": "magma_block",
+    "image": "/items-icons/Magma_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок незерского нароста",
+    "id": "nether_wart_block",
+    "image": "/items-icons/Nether_Wart_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок искажённого нароста",
+    "id": "warped_wart_block",
+    "image": "/items-icons/Warped_Wart_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Костный блок",
+    "id": "bone_block",
+    "image": "/items-icons/Bone_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Шалкеровый ящик",
+    "id": "shulker_box",
+    "image": "/items-icons/Shulker_Box.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белая глазурованная керамика",
+    "id": "white_glazed_terracotta",
+    "image": "/items-icons/White_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевая глазурованная керамика",
+    "id": "orange_glazed_terracotta",
+    "image": "/items-icons/Orange_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурная глазурованная керамика",
+    "id": "magenta_glazed_terracotta",
+    "image": "/items-icons/Magenta_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубая глазурованная керамика",
+    "id": "light_blue_glazed_terracotta",
+    "image": "/items-icons/Light_Blue_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтая глазурованная керамика",
+    "id": "yellow_glazed_terracotta",
+    "image": "/items-icons/Yellow_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовая глазурованная керамика",
+    "id": "lime_glazed_terracotta",
+    "image": "/items-icons/Lime_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовая глазурованная керамика",
+    "id": "pink_glazed_terracotta",
+    "image": "/items-icons/Pink_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серая глазурованная керамика",
+    "id": "gray_glazed_terracotta",
+    "image": "/items-icons/Gray_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серая глазурованная керамика",
+    "id": "light_gray_glazed_terracotta",
+    "image": "/items-icons/Light_Gray_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовая глазурованная керамика",
+    "id": "cyan_glazed_terracotta",
+    "image": "/items-icons/Cyan_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовая глазурованная керамика",
+    "id": "purple_glazed_terracotta",
+    "image": "/items-icons/Purple_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синяя глазурованная керамика",
+    "id": "blue_glazed_terracotta",
+    "image": "/items-icons/Blue_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневая глазурованная керамика",
+    "id": "brown_glazed_terracotta",
+    "image": "/items-icons/Brown_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёная глазурованная керамика",
+    "id": "green_glazed_terracotta",
+    "image": "/items-icons/Green_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красная глазурованная керамика",
+    "id": "red_glazed_terracotta",
+    "image": "/items-icons/Red_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрная глазурованная керамика",
+    "id": "black_glazed_terracotta",
+    "image": "/items-icons/Black_Glazed_Terracotta.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белый бетон",
+    "id": "white_concrete",
+    "image": "/items-icons/White_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевый бетон",
+    "id": "orange_concrete",
+    "image": "/items-icons/Orange_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурный бетон",
+    "id": "magenta_concrete",
+    "image": "/items-icons/Magenta_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубой бетон",
+    "id": "light_blue_concrete",
+    "image": "/items-icons/Light_Blue_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтый бетон",
+    "id": "yellow_concrete",
+    "image": "/items-icons/Yellow_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовый бетон",
+    "id": "lime_concrete",
+    "image": "/items-icons/Lime_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовый бетон",
+    "id": "pink_concrete",
+    "image": "/items-icons/Pink_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серый бетон",
+    "id": "gray_concrete",
+    "image": "/items-icons/Gray_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серый бетон",
+    "id": "light_gray_concrete",
+    "image": "/items-icons/Light_Gray_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовый бетон",
+    "id": "cyan_concrete",
+    "image": "/items-icons/Cyan_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовый бетон",
+    "id": "purple_concrete",
+    "image": "/items-icons/Purple_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синий бетон",
+    "id": "blue_concrete",
+    "image": "/items-icons/Blue_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневый бетон",
+    "id": "brown_concrete",
+    "image": "/items-icons/Brown_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёный бетон",
+    "id": "green_concrete",
+    "image": "/items-icons/Green_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красный бетон",
+    "id": "red_concrete",
+    "image": "/items-icons/Red_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрный бетон",
+    "id": "black_concrete",
+    "image": "/items-icons/Black_Concrete.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белый сухой бетон",
+    "id": "white_concrete_powder",
+    "image": "/items-icons/White_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевый сухой бетон",
+    "id": "orange_concrete_powder",
+    "image": "/items-icons/Orange_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурный сухой бетон",
+    "id": "magenta_concrete_powder",
+    "image": "/items-icons/Magenta_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубой сухой бетон",
+    "id": "light_blue_concrete_powder",
+    "image": "/items-icons/Light_Blue_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтый сухой бетон",
+    "id": "yellow_concrete_powder",
+    "image": "/items-icons/Yellow_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовый сухой бетон",
+    "id": "lime_concrete_powder",
+    "image": "/items-icons/Lime_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовый сухой бетон",
+    "id": "pink_concrete_powder",
+    "image": "/items-icons/Pink_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серый сухой бетон",
+    "id": "gray_concrete_powder",
+    "image": "/items-icons/Gray_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серый сухой бетон",
+    "id": "light_gray_concrete_powder",
+    "image": "/items-icons/Light_Gray_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовый сухой бетон",
+    "id": "cyan_concrete_powder",
+    "image": "/items-icons/Cyan_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовый сухой бетон",
+    "id": "purple_concrete_powder",
+    "image": "/items-icons/Purple_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синий сухой бетон",
+    "id": "blue_concrete_powder",
+    "image": "/items-icons/Blue_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневый сухой бетон",
+    "id": "brown_concrete_powder",
+    "image": "/items-icons/Brown_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёный сухой бетон",
+    "id": "green_concrete_powder",
+    "image": "/items-icons/Green_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красный сухой бетон",
+    "id": "red_concrete_powder",
+    "image": "/items-icons/Red_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрный сухой бетон",
+    "id": "black_concrete_powder",
+    "image": "/items-icons/Black_Concrete_Powder.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Черепашье яйцо",
+    "id": "turtle_egg",
+    "image": "/items-icons/Turtle_Egg.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Яйцо нюхача",
+    "id": "sniffer_egg",
+    "image": "/items-icons/Sniffer_Egg.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Высохший гаст",
+    "id": "dried_ghast",
+    "image": "/items-icons/Dried_Ghast.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок мёртвого трубчатого коралла",
+    "id": "dead_tube_coral_block",
+    "image": "/items-icons/Dead_Tube_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок мёртвого коралла-мозговика",
+    "id": "dead_brain_coral_block",
+    "image": "/items-icons/Dead_Brain_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок мёртвого пузырчатого коралла",
+    "id": "dead_bubble_coral_block",
+    "image": "/items-icons/Dead_Bubble_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок мёртвого огненного коралла",
+    "id": "dead_fire_coral_block",
+    "image": "/items-icons/Dead_Fire_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок мёртвого рогового коралла",
+    "id": "dead_horn_coral_block",
+    "image": "/items-icons/Dead_Horn_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок трубчатого коралла",
+    "id": "tube_coral_block",
+    "image": "/items-icons/Tube_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок коралла-мозговика",
+    "id": "brain_coral_block",
+    "image": "/items-icons/Brain_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок пузырчатого коралла",
+    "id": "bubble_coral_block",
+    "image": "/items-icons/Bubble_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок огненного коралла",
+    "id": "fire_coral_block",
+    "image": "/items-icons/Fire_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок рогового коралла",
+    "id": "horn_coral_block",
+    "image": "/items-icons/Horn_Coral_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Трубчатый коралл",
+    "id": "tube_coral",
+    "image": "/items-icons/Tube_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коралл-мозговик",
+    "id": "brain_coral",
+    "image": "/items-icons/Brain_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пузырчатый коралл",
+    "id": "bubble_coral",
+    "image": "/items-icons/Bubble_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Огненный коралл",
+    "id": "fire_coral",
+    "image": "/items-icons/Fire_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Роговый коралл",
+    "id": "horn_coral",
+    "image": "/items-icons/Horn_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый коралл-мозговик",
+    "id": "dead_brain_coral",
+    "image": "/items-icons/Dead_Brain_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый пузырчатый коралл",
+    "id": "dead_bubble_coral",
+    "image": "/items-icons/Dead_Bubble_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый огненный коралл",
+    "id": "dead_fire_coral",
+    "image": "/items-icons/Dead_Fire_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый роговый коралл",
+    "id": "dead_horn_coral",
+    "image": "/items-icons/Dead_Horn_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый трубчатый коралл",
+    "id": "dead_tube_coral",
+    "image": "/items-icons/Dead_Tube_Coral.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Веерный трубчатый коралл",
+    "id": "tube_coral_fan",
+    "image": "/items-icons/Tube_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Веерный коралл-мозговик",
+    "id": "brain_coral_fan",
+    "image": "/items-icons/Brain_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Веерный пузырчатый коралл",
+    "id": "bubble_coral_fan",
+    "image": "/items-icons/Bubble_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Веерный огненный коралл",
+    "id": "fire_coral_fan",
+    "image": "/items-icons/Fire_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Веерный роговый коралл",
+    "id": "horn_coral_fan",
+    "image": "/items-icons/Horn_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый веерный трубчатый коралл",
+    "id": "dead_tube_coral_fan",
+    "image": "/items-icons/Dead_Tube_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый веерный коралл-мозговик",
+    "id": "dead_brain_coral_fan",
+    "image": "/items-icons/Dead_Brain_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый веерный пузырчатый коралл",
+    "id": "dead_bubble_coral_fan",
+    "image": "/items-icons/Dead_Bubble_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый веерный огненный коралл",
+    "id": "dead_fire_coral_fan",
+    "image": "/items-icons/Dead_Fire_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мёртвый веерный роговый коралл",
+    "id": "dead_horn_coral_fan",
+    "image": "/items-icons/Dead_Horn_Coral_Fan.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синий лёд",
+    "id": "blue_ice",
+    "image": "/items-icons/Blue_Ice.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Морской источник",
+    "id": "conduit",
+    "image": "/items-icons/Conduit.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Подмостки",
+    "id": "scaffolding",
+    "image": "/items-icons/Scaffolding.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Редстоуновая пыль",
+    "id": "redstone",
+    "image": "/items-icons/Redstone.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Редстоуновый блок",
+    "id": "redstone_block",
+    "image": "/items-icons/Redstone_Block.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Редстоуновый повторитель",
+    "id": "repeater",
+    "image": "/items-icons/Repeater.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Редстоуновый компаратор",
+    "id": "comparator",
+    "image": "/items-icons/Comparator.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Поршень",
+    "id": "piston",
+    "image": "/items-icons/Piston.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Липкий поршень",
+    "id": "sticky_piston",
+    "image": "/items-icons/Sticky_Piston.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок слизи",
+    "id": "slime_block",
+    "image": "/items-icons/Slime_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Блок мёда",
+    "id": "honey_block",
+    "image": "/items-icons/Honey_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Наблюдатель",
+    "id": "observer",
+    "image": "/items-icons/Observer.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Воронка",
+    "id": "hopper",
+    "image": "/items-icons/Hopper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Раздатчик",
+    "id": "dispenser",
+    "image": "/items-icons/Dispenser.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Выбрасыватель",
+    "id": "dropper",
+    "image": "/items-icons/Dropper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Кафедра",
+    "id": "lectern",
+    "image": "/items-icons/Lectern.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Мишень",
+    "id": "target",
+    "image": "/items-icons/Target.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Рычаг",
+    "id": "lever",
+    "image": "/items-icons/Lever.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Громоотвод",
+    "id": "lightning_rod",
+    "image": "/items-icons/Lightning_Rod.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Датчик дневного света",
+    "id": "daylight_detector",
+    "image": "/items-icons/Daylight_Detector.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Скалк-сенсор",
+    "id": "sculk_sensor",
+    "image": "/items-icons/Sculk_Sensor.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Откалиброванный скалк-сенсор",
+    "id": "calibrated_sculk_sensor",
+    "image": "/items-icons/Calibrated_Sculk_Sensor.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Динамит",
+    "id": "tnt",
+    "image": "/items-icons/Tnt.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Редстоуновая лампа",
+    "id": "redstone_lamp",
+    "image": "/items-icons/Redstone_Lamp.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Нотный блок",
+    "id": "note_block",
+    "image": "/items-icons/Note_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Энергорельсы",
+    "id": "powered_rail",
+    "image": "/items-icons/Powered_Rail.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Рельсы с датчиком",
+    "id": "detector_rail",
+    "image": "/items-icons/Detector_Rail.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Рельсы",
+    "id": "rail",
+    "image": "/items-icons/Rail.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Активирующие рельсы",
+    "id": "activator_rail",
+    "image": "/items-icons/Activator_Rail.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Седло",
+    "id": "saddle",
+    "image": "/items-icons/Saddle.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Белая упряжь",
+    "id": "white_harness",
+    "image": "/items-icons/white_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевая упряжь",
+    "id": "orange_harness",
+    "image": "/items-icons/orange_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурная упряжь",
+    "id": "magenta_harness",
+    "image": "/items-icons/magenta_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубая упряжь",
+    "id": "light_blue_harness",
+    "image": "/items-icons/light_blue_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтая упряжь",
+    "id": "yellow_harness",
+    "image": "/items-icons/yellow_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовая упряжь",
+    "id": "lime_harness",
+    "image": "/items-icons/lime_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовая упряжь",
+    "id": "pink_harness",
+    "image": "/items-icons/pink_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серая упряжь",
+    "id": "gray_harness",
+    "image": "/items-icons/gray_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серая упряжь",
+    "id": "light_gray_harness",
+    "image": "/items-icons/light_gray_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовая упряжь",
+    "id": "cyan_harness",
+    "image": "/items-icons/cyan_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовая упряжь",
+    "id": "purple_harness",
+    "image": "/items-icons/purple_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синяя упряжь",
+    "id": "blue_harness",
+    "image": "/items-icons/blue_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневая упряжь",
+    "id": "brown_harness",
+    "image": "/items-icons/brown_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёная упряжь",
+    "id": "green_harness",
+    "image": "/items-icons/green_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красная упряжь",
+    "id": "red_harness",
+    "image": "/items-icons/red_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрная упряжь",
+    "id": "black_harness",
+    "image": "/items-icons/black_harness.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Вагонетка",
+    "id": "minecart",
+    "image": "/items-icons/Minecart.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Грузовая вагонетка",
+    "id": "chest_minecart",
+    "image": "/items-icons/Chest_Minecart.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Самоходная вагонетка",
+    "id": "furnace_minecart",
+    "image": "/items-icons/Furnace_Minecart.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Вагонетка с динамитом",
+    "id": "tnt_minecart",
+    "image": "/items-icons/Tnt_Minecart.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Загрузочная вагонетка",
+    "id": "hopper_minecart",
+    "image": "/items-icons/Hopper_Minecart.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Мембрана фантома",
+    "id": "phantom_membrane",
+    "image": "/items-icons/Phantom_Membrane.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Элитры",
+    "id": "elytra",
+    "image": "/items-icons/Elytra.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Черепаший панцирь",
+    "id": "turtle_helmet",
+    "image": "/items-icons/Turtle_Helmet.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Черепаший щиток",
+    "id": "turtle_scute",
+    "image": "/items-icons/Turtle_Scute.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Щиток броненосца",
+    "id": "armadillo_scute",
+    "image": "/items-icons/Armadillo_Scute.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Волчья броня",
+    "id": "wolf_armor",
+    "image": "/items-icons/Wolf_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Огниво",
+    "id": "flint_and_steel",
+    "image": "/items-icons/Flint_And_Steel.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Яблоко",
+    "id": "apple",
+    "image": "/items-icons/Apple.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Лук",
+    "id": "bow",
+    "image": "/items-icons/Bow.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Стрела",
+    "id": "arrow",
+    "image": "/items-icons/Arrow.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Уголь",
+    "id": "coal",
+    "image": "/items-icons/Coal.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Древесный уголь",
+    "id": "charcoal",
+    "image": "/items-icons/Charcoal.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Алмаз",
+    "id": "diamond",
+    "image": "/items-icons/Diamond.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Изумруд",
+    "id": "emerald",
+    "image": "/items-icons/Emerald.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Лазурит",
+    "id": "lapis_lazuli",
+    "image": "/items-icons/Lapis_Lazuli.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Незерский кварц",
+    "id": "quartz",
+    "image": "/items-icons/Quartz.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Осколок аметиста",
+    "id": "amethyst_shard",
+    "image": "/items-icons/Amethyst_Shard.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Рудное железо",
+    "id": "raw_iron",
+    "image": "/items-icons/Raw_Iron.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Железный слиток",
+    "id": "iron_ingot",
+    "image": "/items-icons/Iron_Ingot.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Рудная медь",
+    "id": "raw_copper",
+    "image": "/items-icons/Raw_Copper.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Медный слиток",
+    "id": "copper_ingot",
+    "image": "/items-icons/Copper_Ingot.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Рудное золото",
+    "id": "raw_gold",
+    "image": "/items-icons/Raw_Gold.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Золотой слиток",
+    "id": "gold_ingot",
+    "image": "/items-icons/Gold_Ingot.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Незеритовый слиток",
+    "id": "netherite_ingot",
+    "image": "/items-icons/Netherite_Ingot.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Незеритовый лом",
+    "id": "netherite_scrap",
+    "image": "/items-icons/Netherite_Scrap.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Деревянный меч",
+    "id": "wooden_sword",
+    "image": "/items-icons/Wooden_Sword.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Алмазный меч",
+    "id": "diamond_sword",
+    "image": "/items-icons/Diamond_Sword.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Алмазная лопата",
+    "id": "diamond_shovel",
+    "image": "/items-icons/Diamond_Shovel.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Алмазная кирка",
+    "id": "diamond_pickaxe",
+    "image": "/items-icons/Diamond_Pickaxe.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Алмазный топор",
+    "id": "diamond_axe",
+    "image": "/items-icons/Diamond_Axe.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Алмазная мотыга",
+    "id": "diamond_hoe",
+    "image": "/items-icons/Diamond_Hoe.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Незеритовый меч",
+    "id": "netherite_sword",
+    "image": "/items-icons/Netherite_Sword.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Незеритовая лопата",
+    "id": "netherite_shovel",
+    "image": "/items-icons/Netherite_Shovel.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Незеритовая кирка",
+    "id": "netherite_pickaxe",
+    "image": "/items-icons/Netherite_Pickaxe.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Незеритовый топор",
+    "id": "netherite_axe",
+    "image": "/items-icons/Netherite_Axe.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Незеритовая мотыга",
+    "id": "netherite_hoe",
+    "image": "/items-icons/Netherite_Hoe.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Тушёные грибы",
+    "id": "mushroom_stew",
+    "image": "/items-icons/Mushroom_Stew.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Нить",
+    "id": "string",
+    "image": "/items-icons/String.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Перо",
+    "id": "feather",
+    "image": "/items-icons/Feather.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Порох",
+    "id": "gunpowder",
+    "image": "/items-icons/Gunpowder.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Пшеница",
+    "id": "wheat",
+    "image": "/items-icons/Wheat.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Хлеб",
+    "id": "bread",
+    "image": "/items-icons/Bread.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Койф",
+    "id": "chainmail_helmet",
+    "image": "/items-icons/Chainmail_Helmet.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Кольчуга",
+    "id": "chainmail_chestplate",
+    "image": "/items-icons/Chainmail_Chestplate.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Кольчужные поножи",
+    "id": "chainmail_leggings",
+    "image": "/items-icons/Chainmail_Leggings.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Кольчужные ботинки",
+    "id": "chainmail_boots",
+    "image": "/items-icons/Chainmail_Boots.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Алмазный шлем",
+    "id": "diamond_helmet",
+    "image": "/items-icons/Diamond_Helmet.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Алмазный нагрудник",
+    "id": "diamond_chestplate",
+    "image": "/items-icons/Diamond_Chestplate.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Алмазные поножи",
+    "id": "diamond_leggings",
+    "image": "/items-icons/Diamond_Leggings.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Алмазные ботинки",
+    "id": "diamond_boots",
+    "image": "/items-icons/Diamond_Boots.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Незеритовый шлем",
+    "id": "netherite_helmet",
+    "image": "/items-icons/Netherite_Helmet.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Незеритовый нагрудник",
+    "id": "netherite_chestplate",
+    "image": "/items-icons/Netherite_Chestplate.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Незеритовые поножи",
+    "id": "netherite_leggings",
+    "image": "/items-icons/Netherite_Leggings.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Незеритовые ботинки",
+    "id": "netherite_boots",
+    "image": "/items-icons/Netherite_Boots.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Кремень",
+    "id": "flint",
+    "image": "/items-icons/Flint.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Сырая свинина",
+    "id": "porkchop",
+    "image": "/items-icons/Porkchop.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Жареная свинина",
+    "id": "cooked_porkchop",
+    "image": "/items-icons/Cooked_Porkchop.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Картина",
+    "id": "painting",
+    "image": "/items-icons/Painting.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Золотое яблоко",
+    "id": "golden_apple",
+    "image": "/items-icons/Golden_Apple.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Зачарованное золотое яблоко",
+    "id": "enchanted_golden_apple",
+    "image": "/items-icons/Enchanted_Golden_Apple.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ведро",
+    "id": "bucket",
+    "image": "/items-icons/Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ведро воды",
+    "id": "water_bucket",
+    "image": "/items-icons/Water_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ведро лавы",
+    "id": "lava_bucket",
+    "image": "/items-icons/Lava_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ведро с рыхлым снегом",
+    "id": "powder_snow_bucket",
+    "image": "/items-icons/Powder_Snow_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Кожа",
+    "id": "leather",
+    "image": "/items-icons/Leather.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Ведро молока",
+    "id": "milk_bucket",
+    "image": "/items-icons/Milk_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Иглобрюх в ведре",
+    "id": "pufferfish_bucket",
+    "image": "/items-icons/Pufferfish_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Лосось в ведре",
+    "id": "salmon_bucket",
+    "image": "/items-icons/Salmon_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Треска в ведре",
+    "id": "cod_bucket",
+    "image": "/items-icons/Cod_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Тропическая рыба в ведре",
+    "id": "tropical_fish_bucket",
+    "image": "/items-icons/Tropical_Fish_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Аксолотль в ведре",
+    "id": "axolotl_bucket",
+    "image": "/items-icons/Axolotl_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Серный куб в ведре",
+    "id": "sulfur_cube_bucket",
+    "image": "/items-icons/Sulfur_Cube_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Головастик в ведре",
+    "id": "tadpole_bucket",
+    "image": "/items-icons/Tadpole_Bucket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Кирпич",
+    "id": "brick",
+    "image": "/items-icons/Brick.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Комок глины",
+    "id": "clay_ball",
+    "image": "/items-icons/Clay_Ball.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Блок сушёной ламинарии",
+    "id": "dried_kelp_block",
+    "image": "/items-icons/Dried_Kelp_Block.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Бумага",
+    "id": "paper",
+    "image": "/items-icons/Paper.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Книга",
+    "id": "book",
+    "image": "/items-icons/Book.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сгусток слизи",
+    "id": "slime_ball",
+    "image": "/items-icons/Slime_Ball.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Яйцо",
+    "id": "egg",
+    "image": "/items-icons/Egg.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Голубое яйцо",
+    "id": "blue_egg",
+    "image": "/items-icons/blue_egg.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Коричневое яйцо",
+    "id": "brown_egg",
+    "image": "/items-icons/Brown_Egg.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Компас",
+    "id": "compass",
+    "image": "/items-icons/Compass.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Возвратный компас",
+    "id": "recovery_compass",
+    "image": "/item-textures/Recovery_Compass/png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Мешок",
+    "id": "bundle",
+    "image": "/items-icons/Bundle.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Удочка",
+    "id": "fishing_rod",
+    "image": "/items-icons/Fishing_Rod.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Часы",
+    "id": "clock",
+    "image": "/items-icons/Clock.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Подзорная труба",
+    "id": "spyglass",
+    "image": "/items-icons/Spyglass.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Светокаменная пыль",
+    "id": "glowstone_dust",
+    "image": "/items-icons/Glowstone_Dust.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Сырая треска",
+    "id": "cod",
+    "image": "/items-icons/Cod.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сырой лосось",
+    "id": "salmon",
+    "image": "/items-icons/Salmon.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Тропическая рыба",
+    "id": "tropical_fish",
+    "image": "/items-icons/Tropical_Fish.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Иглобрюх",
+    "id": "pufferfish",
+    "image": "/items-icons/Pufferfish.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Жареная треска",
+    "id": "cooked_cod",
+    "image": "/items-icons/Cooked_Cod.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Жареный лосось",
+    "id": "cooked_salmon",
+    "image": "/items-icons/Cooked_Salmon.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Чернильный мешок",
+    "id": "ink_sac",
+    "image": "/items-icons/Ink_Sac.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Светящийся чернильный мешок",
+    "id": "glow_ink_sac",
+    "image": "/items-icons/Glow_Ink_Sac.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Какао-бобы",
+    "id": "cocoa_beans",
+    "image": "/items-icons/Cocoa_Beans.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белый краситель",
+    "id": "white_dye",
+    "image": "/items-icons/White_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевый краситель",
+    "id": "orange_dye",
+    "image": "/items-icons/Orange_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурный краситель",
+    "id": "magenta_dye",
+    "image": "/items-icons/Magenta_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубой краситель",
+    "id": "light_blue_dye",
+    "image": "/items-icons/Light_Blue_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтый краситель",
+    "id": "yellow_dye",
+    "image": "/items-icons/Yellow_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовый краситель",
+    "id": "lime_dye",
+    "image": "/items-icons/Lime_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовый краситель",
+    "id": "pink_dye",
+    "image": "/items-icons/Pink_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серый краситель",
+    "id": "gray_dye",
+    "image": "/items-icons/Gray_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серый краситель",
+    "id": "light_gray_dye",
+    "image": "/items-icons/Light_Gray_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовый краситель",
+    "id": "cyan_dye",
+    "image": "/items-icons/Cyan_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовый краситель",
+    "id": "purple_dye",
+    "image": "/items-icons/Purple_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синий краситель",
+    "id": "blue_dye",
+    "image": "/items-icons/Blue_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневый краситель",
+    "id": "brown_dye",
+    "image": "/items-icons/Brown_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёный краситель",
+    "id": "green_dye",
+    "image": "/items-icons/Green_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красный краситель",
+    "id": "red_dye",
+    "image": "/items-icons/Red_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрный краситель",
+    "id": "black_dye",
+    "image": "/items-icons/Black_Dye.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Костная мука",
+    "id": "bone_meal",
+    "image": "/items-icons/Bone_Meal.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Кость",
+    "id": "bone",
+    "image": "/items-icons/Bone.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Сахар",
+    "id": "sugar",
+    "image": "/items-icons/Sugar.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Торт",
+    "id": "cake",
+    "image": "/items-icons/Cake.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Печенье",
+    "id": "cookie",
+    "image": "/items-icons/Cookie.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сборщик",
+    "id": "crafter",
+    "image": "/items-icons/Crafter.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ножницы",
+    "id": "shears",
+    "image": "/items-icons/Shears.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Ломтик арбуза",
+    "id": "melon_slice",
+    "image": "/items-icons/Melon_Slice.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сушёная ламинария",
+    "id": "dried_kelp",
+    "image": "/items-icons/Dried_Kelp.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сырая говядина",
+    "id": "beef",
+    "image": "/items-icons/Beef.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Стейк",
+    "id": "cooked_beef",
+    "image": "/items-icons/Cooked_Beef.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сырая курица",
+    "id": "chicken",
+    "image": "/items-icons/Chicken.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Жареная курица",
+    "id": "cooked_chicken",
+    "image": "/items-icons/Cooked_Chicken.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Гнилая плоть",
+    "id": "rotten_flesh",
+    "image": "/items-icons/Rotten_Flesh.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Эндер-жемчуг",
+    "id": "ender_pearl",
+    "image": "/items-icons/Ender_Pearl.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Огненный стержень",
+    "id": "blaze_rod",
+    "image": "/items-icons/Blaze_Rod.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Слеза гаста",
+    "id": "ghast_tear",
+    "image": "/items-icons/Ghast_Tear.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Незерский нарост",
+    "id": "nether_wart",
+    "image": "/items-icons/Nether_Wart.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Бутылочка",
+    "id": "glass_bottle",
+    "image": "/items-icons/Glass_Bottle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Паучий глаз",
+    "id": "spider_eye",
+    "image": "/items-icons/Spider_Eye.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Маринованный паучий глаз",
+    "id": "fermented_spider_eye",
+    "image": "/items-icons/Fermented_Spider_Eye.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Огненный порошок",
+    "id": "blaze_powder",
+    "image": "/items-icons/Blaze_Powder.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Сгусток магмы",
+    "id": "magma_cream",
+    "image": "/items-icons/Magma_Cream.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Око Эндера",
+    "id": "ender_eye",
+    "image": "/items-icons/Ender_Eye.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сверкающий ломтик арбуза",
+    "id": "glistering_melon_slice",
+    "image": "/items-icons/Glistering_Melon_Slice.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пузырёк опыта",
+    "id": "experience_bottle",
+    "image": "/items-icons/Experience_Bottle.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Огненный заряд",
+    "id": "fire_charge",
+    "image": "/items-icons/Fire_Charge.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Заряд ветра",
+    "id": "wind_charge",
+    "image": "/items-icons/Wind_Charge.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Книга и перо",
+    "id": "writable_book",
+    "image": "/items-icons/Writable_Book.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Вихревой стержень",
+    "id": "breeze_rod",
+    "image": "/items-icons/Breeze_Rod.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Булава",
+    "id": "mace",
+    "image": "/items-icons/Mace.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Морковь",
+    "id": "carrot",
+    "image": "/items-icons/Carrot.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Картофель",
+    "id": "potato",
+    "image": "/items-icons/Potato.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Печёный картофель",
+    "id": "baked_potato",
+    "image": "/items-icons/Baked_Potato.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ядовитый картофель",
+    "id": "poisonous_potato",
+    "image": "/items-icons/Poisonous_Potato.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Чистая карта",
+    "id": "map",
+    "image": "/items-icons/Map.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Золотая морковь",
+    "id": "golden_carrot",
+    "image": "/items-icons/Golden_Carrot.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Череп",
+    "id": "skeleton_skull",
+    "image": "/items-icons/Skeleton_Skull.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Череп визер-скелета",
+    "id": "wither_skeleton_skull",
+    "image": "/items-icons/Wither_Skeleton_Skull.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голова зомби",
+    "id": "zombie_head",
+    "image": "/items-icons/Zombie_Head.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голова крипера",
+    "id": "creeper_head",
+    "image": "/items-icons/Creeper_Head.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голова дракона",
+    "id": "dragon_head",
+    "image": "/items-icons/Dragon_Head.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голова пиглина",
+    "id": "piglin_head",
+    "image": "/items-icons/Piglin_Head.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Звезда Незера",
+    "id": "nether_star",
+    "image": "/items-icons/Nether_Star.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Тыквенный пирог",
+    "id": "pumpkin_pie",
+    "image": "/items-icons/Pumpkin_Pie.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Фейерверк",
+    "id": "firework_rocket",
+    "image": "/items-icons/Firework_Rocket.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пиротехническая звезда",
+    "id": "firework_star",
+    "image": "/items-icons/Firework_Star.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Незерский кирпич",
+    "id": "nether_brick",
+    "image": "/items-icons/Nether_Brick.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Смоляной кирпич",
+    "id": "resin_brick",
+    "image": "/items-icons/resin_brick.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Осколок призмарина",
+    "id": "prismarine_shard",
+    "image": "/items-icons/Prismarine_Shard.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Кристалл призмарина",
+    "id": "prismarine_crystals",
+    "image": "/items-icons/Prismarine_Crystals.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Сырая крольчатина",
+    "id": "rabbit",
+    "image": "/items-icons/Rabbit.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жареная крольчатина",
+    "id": "cooked_rabbit",
+    "image": "/items-icons/Cooked_Rabbit.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Тушёный кролик",
+    "id": "rabbit_stew",
+    "image": "/items-icons/Rabbit_Stew.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Кроличья лапка",
+    "id": "rabbit_foot",
+    "image": "/items-icons/Rabbit_Foot.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Кроличья шкурка",
+    "id": "rabbit_hide",
+    "image": "/items-icons/Rabbit_Hide.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Стойка для брони",
+    "id": "armor_stand",
+    "image": "/items-icons/Armor_Stand.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Медная конская броня",
+    "id": "copper_horse_armor",
+    "image": "/items-icons/Copper_Horse_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Железная конская броня",
+    "id": "iron_horse_armor",
+    "image": "/items-icons/Iron_Horse_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Золотая конская броня",
+    "id": "golden_horse_armor",
+    "image": "/items-icons/Golden_Horse_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Алмазная конская броня",
+    "id": "diamond_horse_armor",
+    "image": "/items-icons/Diamond_Horse_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Незеритовая конская броня",
+    "id": "netherite_horse_armor",
+    "image": "/items-icons/Netherite_Horse_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Кожаная конская броня",
+    "id": "leather_horse_armor",
+    "image": "/items-icons/Leather_Horse_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Поводок",
+    "id": "lead",
+    "image": "/items-icons/Lead.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Бирка",
+    "id": "name_tag",
+    "image": "/items-icons/Name_Tag.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Сырая баранина",
+    "id": "mutton",
+    "image": "/items-icons/Mutton.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Жареная баранина",
+    "id": "cooked_mutton",
+    "image": "/items-icons/Cooked_Mutton.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Кристалл Энда",
+    "id": "end_crystal",
+    "image": "/items-icons/End_Crystal.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Плод хоруса",
+    "id": "chorus_fruit",
+    "image": "/items-icons/Chorus_Fruit.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Семена факельника",
+    "id": "torchflower_seeds",
+    "image": "/items-icons/Torchflower_Seeds.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Стручок кувшинницы",
+    "id": "pitcher_pod",
+    "image": "/items-icons/Pitcher_Pod.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Свёкла",
+    "id": "beetroot",
+    "image": "/items-icons/Beetroot.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Свекольный суп",
+    "id": "beetroot_soup",
+    "image": "/items-icons/Beetroot_Soup.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Дыхание дракона",
+    "id": "dragon_breath",
+    "image": "/items-icons/Dragon_Breath.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Спектральная стрела",
+    "id": "spectral_arrow",
+    "image": "/items-icons/Spectral_Arrow.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Щит",
+    "id": "shield",
+    "image": "/items-icons/Shield.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Алмазное копьё",
+    "id": "diamond_spear",
+    "image": "/items-icons/Diamond_Spear.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Незеритовое копьё",
+    "id": "netherite_spear",
+    "image": "/items-icons/Netherite_Spear.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Тотем бессмертия",
+    "id": "totem_of_undying",
+    "image": "/items-icons/Totem_Of_Undying.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Панцирь шалкера",
+    "id": "shulker_shell",
+    "image": "/items-icons/Shulker_Shell.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Пластинка 13",
+    "id": "music_disc_13",
+    "image": "/items-icons/music_disc_13.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка cat",
+    "id": "music_disc_cat",
+    "image": "/items-icons/Music_Disc_Cat.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка blocks",
+    "id": "music_disc_blocks",
+    "image": "/items-icons/Music_Disc_Blocks.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка chirp",
+    "id": "music_disc_chirp",
+    "image": "/items-icons/Music_Disc_Chirp.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка creator",
+    "id": "music_disc_creator",
+    "image": "/items-icons/Music_Disc_Creator.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка reator_music_box",
+    "id": "music_disc_creator_music_box",
+    "image": "/items-icons/Music_Disc_Creator_Music_Box.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка far",
+    "id": "music_disc_far",
+    "image": "/items-icons/Music_Disc_Far.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка lava_chicken",
+    "id": "music_disc_lava_chicken",
+    "image": "/items-icons/music_disc_lava_chicken.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка mall",
+    "id": "music_disc_mall",
+    "image": "/items-icons/Music_Disc_Mall.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка mellohi",
+    "id": "music_disc_mellohi",
+    "image": "/items-icons/Music_Disc_Mellohi.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка stal",
+    "id": "music_disc_stal",
+    "image": "/items-icons/Music_Disc_Stal.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка strad",
+    "id": "music_disc_strad",
+    "image": "/items-icons/Music_Disc_Strad.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка ward",
+    "id": "music_disc_ward",
+    "image": "/items-icons/Music_Disc_Ward.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка 11",
+    "id": "music_disc_11",
+    "image": "/items-icons/music_disc_11.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка wait",
+    "id": "music_disc_wait",
+    "image": "/items-icons/Music_Disc_Wait.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка otherside",
+    "id": "music_disc_otherside",
+    "image": "/items-icons/Music_Disc_Otherside.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка relic",
+    "id": "music_disc_relic",
+    "image": "/items-icons/Music_Disc_Relic.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка 5",
+    "id": "music_disc_5",
+    "image": "/items-icons/Music_Disc_5.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка pigstep",
+    "id": "music_disc_pigstep",
+    "image": "/items-icons/Music_Disc_Pigstep.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка precipice",
+    "id": "music_disc_precipice",
+    "image": "/items-icons/Music_Disc_Precipice.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пластинка tears",
+    "id": "music_disc_tears",
+    "image": "/items-icons/music_disc_tears.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Осколок пластинки",
+    "id": "disc_fragment_5",
+    "image": "/items-icons/Disc_Fragment_5.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Трезубец",
+    "id": "trident",
+    "image": "/items-icons/Trident.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Раковина наутилуса",
+    "id": "nautilus_shell",
+    "image": "/items-icons/Nautilus_Shell.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Железная броня наутилуса",
+    "id": "iron_nautilus_armor",
+    "image": "/items-icons/Iron_Nautilus_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Золотая броня наутилуса",
+    "id": "golden_nautilus_armor",
+    "image": "/items-icons/Golden_Nautilus_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Алмазная броня наутилуса",
+    "id": "diamond_nautilus_armor",
+    "image": "/items-icons/Diamond_Nautilus_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Незеритовая броня наутилуса",
+    "id": "netherite_nautilus_armor",
+    "image": "/items-icons/Netherite_Nautilus_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Медная броня наутилуса",
+    "id": "copper_nautilus_armor",
+    "image": "/items-icons/Copper_Nautilus_Armor.png",
+    "category": "Броня"
+  },
+  {
+    "name": "Сердце моря",
+    "id": "heart_of_the_sea",
+    "image": "/items-icons/Heart_Of_The_Sea.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Арбалет",
+    "id": "crossbow",
+    "image": "/items-icons/Crossbow.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Загадочное рагу",
+    "id": "suspicious_stew",
+    "image": "/items-icons/Suspicious_Stew.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Цветок»",
+    "id": "flower_banner_pattern",
+    "image": "/items-icons/flower_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Крипер»",
+    "id": "creeper_banner_pattern",
+    "image": "/items-icons/creeper_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Череп»",
+    "id": "skull_banner_pattern",
+    "image": "/items-icons/skull_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Нечто»",
+    "id": "mojang_banner_pattern",
+    "image": "/items-icons/mojang_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Глобус»",
+    "id": "globe_banner_pattern",
+    "image": "/items-icons/globe_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Рыло»",
+    "id": "piglin_banner_pattern",
+    "image": "/items-icons/piglin_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Поток»",
+    "id": "flow_banner_pattern",
+    "image": "/items-icons/flow_banner_Pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Вихрь»",
+    "id": "guster_banner_pattern",
+    "image": "/items-icons/guster_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Муровка»",
+    "id": "field_masoned_banner_pattern",
+    "image": "/items-icons/field_Masoned_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Узор флага «Зубчатая кайма»",
+    "id": "bordure_indented_banner_pattern",
+    "image": "/items-icons/bordure_Indented_banner_pattern.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Козий рог",
+    "id": "goat_horn",
+    "image": "/items-icons/Goat_Horn.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Колокол",
+    "id": "bell",
+    "image": "/items-icons/Bell.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фонарь",
+    "id": "lantern",
+    "image": "/items-icons/Lantern.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фонарь душ",
+    "id": "soul_lantern",
+    "image": "/items-icons/Soul_Lantern.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Медный фонарь",
+    "id": "copper_lantern",
+    "image": "/items-icons/Copper_Lantern.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сладкие ягоды",
+    "id": "sweet_berries",
+    "image": "/items-icons/Sweet_Berries.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светящиеся ягоды",
+    "id": "glow_berries",
+    "image": "/items-icons/Glow_Berries.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Грибосвет",
+    "id": "shroomlight",
+    "image": "/items-icons/Shroomlight.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пчелиные соты",
+    "id": "honeycomb",
+    "image": "/items-icons/Honeycomb.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Пчелиное гнездо",
+    "id": "bee_nest",
+    "image": "/items-icons/Bee_Nest.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Улей",
+    "id": "beehive",
+    "image": "/items-icons/Beehive.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бутылочка мёда",
+    "id": "honey_bottle",
+    "image": "/items-icons/Honey_Bottle.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Блок пчелиных сот",
+    "id": "honeycomb_block",
+    "image": "/items-icons/Honeycomb_Block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Магнетит",
+    "id": "lodestone",
+    "image": "/items-icons/Lodestone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Плачущий обсидиан",
+    "id": "crying_obsidian",
+    "image": "/items-icons/Crying_Obsidian.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чернит",
+    "id": "blackstone",
+    "image": "/items-icons/Blackstone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Золочёный чернит",
+    "id": "gilded_blackstone",
+    "image": "/items-icons/Gilded_Blackstone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный чернит",
+    "id": "polished_blackstone",
+    "image": "/items-icons/Polished_Blackstone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Якорь возрождения",
+    "id": "respawn_anchor",
+    "image": "/items-icons/Respawn_Anchor.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Свеча",
+    "id": "candle",
+    "image": "/items-icons/Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белая свеча",
+    "id": "white_candle",
+    "image": "/items-icons/White_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевая свеча",
+    "id": "orange_candle",
+    "image": "/items-icons/Orange_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурная свеча",
+    "id": "magenta_candle",
+    "image": "/items-icons/Magenta_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубая свеча",
+    "id": "light_blue_candle",
+    "image": "/items-icons/Light_Blue_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтая свеча",
+    "id": "yellow_candle",
+    "image": "/items-icons/Yellow_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовая свеча",
+    "id": "lime_candle",
+    "image": "/items-icons/Lime_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовая свеча",
+    "id": "pink_candle",
+    "image": "/items-icons/Pink_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серая свеча",
+    "id": "gray_candle",
+    "image": "/items-icons/Gray_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серая свеча",
+    "id": "light_gray_candle",
+    "image": "/items-icons/Light_Gray_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовая свеча",
+    "id": "cyan_candle",
+    "image": "/items-icons/Cyan_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовая свеча",
+    "id": "purple_candle",
+    "image": "/items-icons/Purple_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синяя свеча",
+    "id": "blue_candle",
+    "image": "/items-icons/Blue_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневая свеча",
+    "id": "brown_candle",
+    "image": "/items-icons/Brown_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёная свеча",
+    "id": "green_candle",
+    "image": "/items-icons/Green_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красная свеча",
+    "id": "red_candle",
+    "image": "/items-icons/Red_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрная свеча",
+    "id": "black_candle",
+    "image": "/items-icons/Black_Candle.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Аметистовая друза",
+    "id": "amethyst_cluster",
+    "image": "/items-icons/Amethyst_Cluster.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Капельник",
+    "id": "pointed_dripstone",
+    "image": "/items-icons/Pointed_Dripstone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серный шип",
+    "id": "sulfur_spike",
+    "image": "/items-icons/sulfur_spike.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Охристая квампа",
+    "id": "ochre_froglight",
+    "image": "/items-icons/Ochre_Froglight.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Малахитовая квампа",
+    "id": "verdant_froglight",
+    "image": "/items-icons/Verdant_Froglight.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Перламутровая квампа",
+    "id": "pearlescent_froglight",
+    "image": "/items-icons/Pearlescent_Froglight.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лягушачья икра",
+    "id": "frogspawn",
+    "image": "/items-icons/Frogspawn.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Осколок эха",
+    "id": "echo_shard",
+    "image": "/items-icons/Echo_Shard.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Кисть",
+    "id": "brush",
+    "image": "/items-icons/Brush.png",
+    "category": "Инструменты"
+  },
+  {
+    "name": "Незеритовое улучшение",
+    "id": "netherite_upgrade_smithing_template",
+    "image": "/items-icons/Netherite_Upgrade_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Страж»",
+    "id": "sentry_armor_trim_smithing_template",
+    "image": "/items-icons/Sentry_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Дюна»",
+    "id": "dune_armor_trim_smithing_template",
+    "image": "/items-icons/Dune_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Берег»",
+    "id": "coast_armor_trim_smithing_template",
+    "image": "/items-icons/Coast_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Дебри»",
+    "id": "wild_armor_trim_smithing_template",
+    "image": "/items-icons/Wild_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Хранитель»",
+    "id": "ward_armor_trim_smithing_template",
+    "image": "/items-icons/Ward_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Око»",
+    "id": "eye_armor_trim_smithing_template",
+    "image": "/items-icons/Eye_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Вредина»",
+    "id": "vex_armor_trim_smithing_template",
+    "image": "/items-icons/Vex_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Прилив»",
+    "id": "tide_armor_trim_smithing_template",
+    "image": "/items-icons/Tide_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Рыло»",
+    "id": "snout_armor_trim_smithing_template",
+    "image": "/items-icons/Snout_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Ребро»",
+    "id": "rib_armor_trim_smithing_template",
+    "image": "/items-icons/Rib_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Шпиль»",
+    "id": "spire_armor_trim_smithing_template",
+    "image": "/items-icons/Spire_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Искатель»",
+    "id": "wayfinder_armor_trim_smithing_template",
+    "image": "/items-icons/Wayfinder_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Скульптор»",
+    "id": "shaper_armor_trim_smithing_template",
+    "image": "/items-icons/Shaper_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Тишина»",
+    "id": "silence_armor_trim_smithing_template",
+    "image": "/items-icons/Silence_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Собиратель»",
+    "id": "raiser_armor_trim_smithing_template",
+    "image": "/items-icons/Raiser_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Вождь»",
+    "id": "host_armor_trim_smithing_template",
+    "image": "/items-icons/Host_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Поток»",
+    "id": "flow_armor_trim_smithing_template",
+    "image": "/items-icons/Flow_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Отделка «Ось»",
+    "id": "bolt_armor_trim_smithing_template",
+    "image": "/items-icons/Bolt_Armor_Trim_Smithing_Template.png",
+    "category": "Шаблоны"
+  },
+  {
+    "name": "Глиняный черепок «Рыбак»",
+    "id": "angler_pottery_sherd",
+    "image": "/items-icons/Angler_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Лучник»",
+    "id": "archer_pottery_sherd",
+    "image": "/items-icons/Archer_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Руки вверх»",
+    "id": "arms_up_pottery_sherd",
+    "image": "/items-icons/Arms_Up_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Клинок»",
+    "id": "blade_pottery_sherd",
+    "image": "/items-icons/Blade_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Зельевар»",
+    "id": "brewer_pottery_sherd",
+    "image": "/items-icons/Brewer_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Пламя»",
+    "id": "burn_pottery_sherd",
+    "image": "/items-icons/Burn_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Угроза»",
+    "id": "danger_pottery_sherd",
+    "image": "/items-icons/Danger_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Исследователь»",
+    "id": "explorer_pottery_sherd",
+    "image": "/items-icons/Explorer_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Поток»",
+    "id": "flow_pottery_sherd",
+    "image": "/items-icons/Flow_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Друг»",
+    "id": "friend_pottery_sherd",
+    "image": "/items-icons/Friend_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Вихрь»",
+    "id": "guster_pottery_sherd",
+    "image": "/items-icons/Guster_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Сердце»",
+    "id": "heart_pottery_sherd",
+    "image": "/items-icons/Heart_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Разбитое сердце»",
+    "id": "heartbreak_pottery_sherd",
+    "image": "/items-icons/Heartbreak_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Вой»",
+    "id": "howl_pottery_sherd",
+    "image": "/items-icons/Howl_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Шахтёр»",
+    "id": "miner_pottery_sherd",
+    "image": "/items-icons/Miner_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Скорбь»",
+    "id": "mourner_pottery_sherd",
+    "image": "/items-icons/Mourner_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Изобилие»",
+    "id": "plenty_pottery_sherd",
+    "image": "/items-icons/Plenty_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Награда»",
+    "id": "prize_pottery_sherd",
+    "image": "/items-icons/Prize_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Обтёсывание»",
+    "id": "scrape_pottery_sherd",
+    "image": "/items-icons/Scrape_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Сноп»",
+    "id": "sheaf_pottery_sherd",
+    "image": "/items-icons/Sheaf_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Укрытие»",
+    "id": "shelter_pottery_sherd",
+    "image": "/items-icons/Shelter_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Череп»",
+    "id": "skull_pottery_sherd",
+    "image": "/items-icons/Skull_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Глиняный черепок «Шмыг»",
+    "id": "snort_pottery_sherd",
+    "image": "/items-icons/Snort_Pottery_Sherd.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Медная лампа",
+    "id": "copper_bulb",
+    "image": "/items-icons/Copper_Bulb.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ключ испытаний",
+    "id": "trial_key",
+    "image": "/items-icons/Trial_Key.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зловещий ключ испытаний",
+    "id": "ominous_trial_key",
+    "image": "/items-icons/Ominous_Trial_Key.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зловещая бутылочка I",
+    "id": "ominous_bottle:1",
+    "image": "/items-icons/Ominous_Bottle.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зловещая бутылочка II",
+    "id": "ominous_bottle:2",
+    "image": "/items-icons/Ominous_Bottle.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зловещая бутылочка III",
+    "id": "ominous_bottle:3",
+    "image": "/items-icons/Ominous_Bottle.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зловещая бутылочка IV",
+    "id": "ominous_bottle:4",
+    "image": "/items-icons/Ominous_Bottle.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зловещая бутылочка V",
+    "id": "ominous_bottle:5",
+    "image": "/items-icons/Ominous_Bottle.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье замедления (1:30)",
+    "id": "potion[potion_contents={potion:\"slowness\"}]",
+    "image": "/items-icons/Potion_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье ночного зрения (3:00)",
+    "id": "potion[potion_contents={potion:\"night_vision\"}]",
+    "image": "/items-icons/Potion_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье замедления (0:20)",
+    "id": "potion[potion_contents={potion:\"long_slowness\"}]",
+    "image": "/items-icons/Potion_Long_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Бутылочка воды",
+    "id": "potion[potion_contents={potion:\"water\"}]",
+    "image": "/items-icons/Potion_Water.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Заурядное зелье",
+    "id": "potion[potion_contents={potion:\"mundane\"}]",
+    "image": "/items-icons/Potion_Mundane.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье прыгучести (8:00)",
+    "id": "potion[potion_contents={potion:\"long_leaping\"}]",
+    "image": "/items-icons/Potion_Long_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье ночного зрения (8:00)",
+    "id": "potion[potion_contents={potion:\"long_night_vision\"}]",
+    "image": "/items-icons/Potion_Long_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье невидимости (3:00)",
+    "id": "potion[potion_contents={potion:\"invisibility\"}]",
+    "image": "/items-icons/Potion_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье невидимости (8:00)",
+    "id": "potion[potion_contents={potion:\"long_invisibility\"}]",
+    "image": "/items-icons/Potion_Long_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье прыгучести (3:00)",
+    "id": "potion[potion_contents={potion:\"leaping\"}]",
+    "image": "/items-icons/Potion_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье черепашьей мощи (0:20)",
+    "id": "potion[potion_contents={potion:\"turtle_master\"}]",
+    "image": "/items-icons/Potion_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье прыгучести II (1:30)",
+    "id": "potion[potion_contents={potion:\"strong_leaping\"}]",
+    "image": "/items-icons/Potion_Strong_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье огнестойкости (3:00)",
+    "id": "potion[potion_contents={potion:\"fire_resistance\"}]",
+    "image": "/items-icons/Potion_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье огнестойкости (8:00)",
+    "id": "potion[potion_contents={potion:\"long_fire_resistance\"}]",
+    "image": "/items-icons/Potion_Long_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье ускорения (3:00)",
+    "id": "potion[potion_contents={potion:\"swiftness\"}]",
+    "image": "/items-icons/Potion_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье замедления IV (0:20)",
+    "id": "potion[potion_contents={potion:\"strong_slowness\"}]",
+    "image": "/items-icons/Potion_Strong_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье отравления (2:00)",
+    "id": "potion[potion_contents={potion:\"long_poison\"}]",
+    "image": "/items-icons/Potion_Long_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье черепашьей мощи (0:40)",
+    "id": "potion[potion_contents={potion:\"long_turtle_master\"}]",
+    "image": "/items-icons/Potion_Long_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье силы (8:00)",
+    "id": "potion[potion_contents={potion:\"long_strength\"}]",
+    "image": "/items-icons/Potion_Long_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье заражения (3:00)",
+    "id": "potion[potion_contents={potion:\"infested\"}]",
+    "image": "/items-icons/Potion_Long_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье слизи (3:00)",
+    "id": "potion[potion_contents={potion:\"oozing\"}]",
+    "image": "/items-icons/Potion_Long_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье паутины (3:00)",
+    "id": "potion[potion_contents={potion:\"weaving\"}]",
+    "image": "/items-icons/Potion_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье ветрового заряда (3:00)",
+    "id": "potion[potion_contents={potion:\"wind_charged\"}]",
+    "image": "/items-icons/Potion_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье замедленного падения (4:00)",
+    "id": "potion[potion_contents={potion:\"long_slow_falling\"}]",
+    "image": "/items-icons/Potion_Long_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье плавного падения (1:30)",
+    "id": "potion[potion_contents={potion:\"slow_falling\"}]",
+    "image": "/items-icons/Potion_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье слабости (4:00)",
+    "id": "potion[potion_contents={potion:\"long_weakness\"}]",
+    "image": "/items-icons/Potion_Long_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье слабости (1:30)",
+    "id": "potion[potion_contents={potion:\"weakness\"}]",
+    "image": "/items-icons/Potion_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье силы II (3:00)",
+    "id": "potion[potion_contents={potion:\"strong_strength\"}]",
+    "image": "/items-icons/Potion_Strong_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье силы (3:00)",
+    "id": "potion[potion_contents={potion:\"strength\"}]",
+    "image": "/items-icons/Potion_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье черепашьей мощи II (0:20)",
+    "id": "potion[potion_contents={potion:\"strong_turtle_master\"}]",
+    "image": "/items-icons/Potion_Strong_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье регенерации II (0:22)",
+    "id": "potion[potion_contents={potion:\"strong_regeneration\"}]",
+    "image": "/items-icons/Potion_Strong_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье регенерации (2:00)",
+    "id": "potion[potion_contents={potion:\"long_regeneration\"}]",
+    "image": "/items-icons/Potion_Long_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье регенерации (0:45)",
+    "id": "potion[potion_contents={potion:\"regeneration\"}]",
+    "image": "/items-icons/Potion_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье отравления II (0:22)",
+    "id": "potion[potion_contents={potion:\"strong_poison\"}]",
+    "image": "/items-icons/Potion_Strong_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье отравления (0:45)",
+    "id": "potion[potion_contents={potion:\"poison\"}]",
+    "image": "/items-icons/Potion_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье порчи II",
+    "id": "potion[potion_contents={potion:\"strong_harming\"}]",
+    "image": "/items-icons/Potion_Strong_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье порчи",
+    "id": "potion[potion_contents={potion:\"harming\"}]",
+    "image": "/items-icons/Potion_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье исцеления",
+    "id": "potion[potion_contents={potion:\"strong_healing\"}]",
+    "image": "/items-icons/Potion_Strong_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье исцеления II",
+    "id": "potion[potion_contents={potion:\"healing\"}]",
+    "image": "/items-icons/Potion_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье подводного дыхания (8:00)",
+    "id": "potion[potion_contents={potion:\"long_water_breathing\"}]",
+    "image": "/items-icons/Potion_Long_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье подводного дыхания (3:00)",
+    "id": "potion[potion_contents={potion:\"water_breathing\"}]",
+    "image": "/items-icons/Potion_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье ускорения (8:00)",
+    "id": "potion[potion_contents={potion:\"long_swiftness\"}]",
+    "image": "/items-icons/Potion_Long_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Зелье ускорения II (1:30)",
+    "id": "potion[potion_contents={potion:\"strong_swiftness\"}]",
+    "image": "/items-icons/Potion_Strong_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье отравления II (0:22)",
+    "id": "splash_potion[potion_contents={potion:\"strong_poison\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье регенерации (2:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_regeneration\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье регенерации (0:45)",
+    "id": "splash_potion[potion_contents={potion:\"regeneration\"}]",
+    "image": "/items-icons/Splash_Potion_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье исцеления II",
+    "id": "splash_potion[potion_contents={potion:\"strong_healing\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье отравления (2:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_poison\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье отравления (0:45)",
+    "id": "splash_potion[potion_contents={potion:\"poison\"}]",
+    "image": "/items-icons/Splash_Potion_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье порчи",
+    "id": "splash_potion[potion_contents={potion:\"harming\"}]",
+    "image": "/items-icons/Splash_Potion_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье силы (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"strength\"}]",
+    "image": "/items-icons/Splash_Potion_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье исцеления",
+    "id": "splash_potion[potion_contents={potion:\"healing\"}]",
+    "image": "/items-icons/Splash_Potion_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье регенерации II (0:22)",
+    "id": "splash_potion[potion_contents={potion:\"strong_regeneration\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье силы (8:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_strength\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье силы II (1:30)",
+    "id": "splash_potion[potion_contents={potion:\"strong_strength\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье слабости (1:30)",
+    "id": "splash_potion[potion_contents={potion:\"weakness\"}]",
+    "image": "/items-icons/Splash_Potion_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье слабости (4:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_weakness\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье плавного падения (1:30)",
+    "id": "splash_potion[potion_contents={potion:\"slow_falling\"}]",
+    "image": "/items-icons/Splash_Potion_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье плавного падения (4:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_slow_falling\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье ветрового заряда (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"wind_charged\"}]",
+    "image": "/items-icons/Splash_Potion_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье паутины (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"weaving\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье слизистости (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"oozing\"}]",
+    "image": "/items-icons/Splash_Potion_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье заражения (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"infested\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье водного дыхания (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"water_breathing\"}]",
+    "image": "/items-icons/Splash_Potion_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье водного дыхания (8:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_water_breathing\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье вреда II",
+    "id": "splash_potion[potion_contents={potion:\"strong_harming\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье черепашьей мощи II (0:20)",
+    "id": "splash_potion[potion_contents={potion:\"strong_turtle_master\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье прыгучести (8:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_leaping\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье черепашьей мощи (0:40)",
+    "id": "splash_potion[potion_contents={potion:\"long_turtle_master\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье ночного зрения (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"night_vision\"}]",
+    "image": "/items-icons/Splash_Potion_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье ночного зрения (8:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_night_vision\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье невидимости (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"invisibility\"}]",
+    "image": "/items-icons/Splash_Potion_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье невидимости (8:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_invisibility\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье прыгучести (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"leaping\"}]",
+    "image": "/items-icons/Splash_Potion_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывная бутылочка воды",
+    "id": "splash_potion[potion_contents={potion:\"water\"}]",
+    "image": "/items-icons/Splash_Potion_Water.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье прыгучести II (1:30)",
+    "id": "splash_potion[potion_contents={potion:\"strong_leaping\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье огнестойкости (8:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_fire_resistance\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье стремительности (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"swiftness\"}]",
+    "image": "/items-icons/Splash_Potion_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье стремительности (8:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_swiftness\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье стремительности II (1:30)",
+    "id": "splash_potion[potion_contents={potion:\"strong_swiftness\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье замедления (1:30)",
+    "id": "splash_potion[potion_contents={potion:\"slowness\"}]",
+    "image": "/items-icons/Splash_Potion_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье замедления (4:00)",
+    "id": "splash_potion[potion_contents={potion:\"long_slowness\"}]",
+    "image": "/items-icons/Splash_Potion_Long_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье замедления IV (0:20)",
+    "id": "splash_potion[potion_contents={potion:\"strong_slowness\"}]",
+    "image": "/items-icons/Splash_Potion_Strong_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье черепашьей мощи (0:20)",
+    "id": "splash_potion[potion_contents={potion:\"turtle_master\"}]",
+    "image": "/items-icons/Splash_Potion_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Взрывное зелье огнестойкости (3:00)",
+    "id": "splash_potion[potion_contents={potion:\"fire_resistance\"}]",
+    "image": "/items-icons/Splash_Potion_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела отравления (0:05)",
+    "id": "tipped_arrow[potion_contents={potion:\"poison\"}]",
+    "image": "/items-icons/Tipped_Arrow_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела водного дыхания (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_water_breathing\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела порчи",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_harming\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела порчи II",
+    "id": "tipped_arrow[potion_contents={potion:\"harming\"}]",
+    "image": "/items-icons/Tipped_Arrow_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела исцеления II",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_healing\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела исцеления",
+    "id": "tipped_arrow[potion_contents={potion:\"healing\"}]",
+    "image": "/items-icons/Tipped_Arrow_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела отравления (0:15)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_poison\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела силы (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"strength\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела отравления II (0:02)",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_poison\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела регенерации (0:05)",
+    "id": "tipped_arrow[potion_contents={potion:\"regeneration\"}]",
+    "image": "/items-icons/Tipped_Arrow_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела регенерации II (0:02)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_regeneration\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела регенерации (0:15)",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_regeneration\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела силы (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_strength\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела силы II (0:11)",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_strength\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела слабости (0:11)",
+    "id": "tipped_arrow[potion_contents={potion:\"weakness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела слабости (0:30)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_weakness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела черепашьей мощи II (0:02)",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_turtle_master\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела водного дыхания (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"water_breathing\"}]",
+    "image": "/items-icons/Tipped_Arrow_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела прыгучести II (0:11)",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_leaping\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела черепашьей мощи (0:05)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_turtle_master\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела прыгучести (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"leaping\"}]",
+    "image": "/items-icons/Tipped_Arrow_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела ночного зрения (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"night_vision\"}]",
+    "image": "/items-icons/Tipped_Arrow_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела ночного зрения (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_night_vision\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела невидимости (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"invisibility\"}]",
+    "image": "/items-icons/Tipped_Arrow_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела невидимости (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_invisibility\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела прыгучести (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_leaping\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела черепашьей мощи (0:05)",
+    "id": "tipped_arrow[potion_contents={potion:\"turtle_master\"}]",
+    "image": "/items-icons/Tipped_Arrow_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела огнестойкости (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"fire_resistance\"}]",
+    "image": "/items-icons/Tipped_Arrow_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела огнестойкости (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_fire_resistance\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела стремительности (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"swiftness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела стремительности (1:00)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_swiftness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела стремительности II (0:11)",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_swiftness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела замедления (0:11)",
+    "id": "tipped_arrow[potion_contents={potion:\"slowness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела замедления (0:30)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_slowness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела замедления IV (0:02)",
+    "id": "tipped_arrow[potion_contents={potion:\"strong_slowness\"}]",
+    "image": "/items-icons/Tipped_Arrow_Strong_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела плавного падения (0:11)",
+    "id": "tipped_arrow[potion_contents={potion:\"slow_falling\"}]",
+    "image": "/items-icons/Tipped_Arrow_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела слизи (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"oozing\"}]",
+    "image": "/items-icons/Tipped_Arrow_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела заражения (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"infested\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела паутины (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"weaving\"}]",
+    "image": "/items-icons/Tipped_Arrow_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела ветрового заряда (0:22)",
+    "id": "tipped_arrow[potion_contents={potion:\"wind_charged\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Стрела плавного падения (0:30)",
+    "id": "tipped_arrow[potion_contents={potion:\"long_slow_falling\"}]",
+    "image": "/items-icons/Tipped_Arrow_Long_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье замедленного падения (0:22)",
+    "id": "lingering_potion[potion_contents={potion:\"slow_falling\"}]",
+    "image": "/items-icons/Lingering_Potion_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье ускорения (2:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_swiftness\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье силы (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"strength\"}]",
+    "image": "/items-icons/Lingering_Potion_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье регенерации II (0:05)",
+    "id": "lingering_potion[potion_contents={potion:\"strong_regeneration\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье регенерации (0:30)",
+    "id": "lingering_potion[potion_contents={potion:\"long_regeneration\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье регенерации (0:11)",
+    "id": "lingering_potion[potion_contents={potion:\"regeneration\"}]",
+    "image": "/items-icons/Lingering_Potion_Regeneration.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье отравления II (0:05)",
+    "id": "lingering_potion[potion_contents={potion:\"strong_poison\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье отравления (0:30)",
+    "id": "lingering_potion[potion_contents={potion:\"long_poison\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье отравления (0:11)",
+    "id": "lingering_potion[potion_contents={potion:\"poison\"}]",
+    "image": "/items-icons/Lingering_Potion_Poison.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье порчи II",
+    "id": "lingering_potion[potion_contents={potion:\"strong_harming\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье исцеления",
+    "id": "lingering_potion[potion_contents={potion:\"healing\"}]",
+    "image": "/items-icons/Lingering_Potion_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье порчи",
+    "id": "lingering_potion[potion_contents={potion:\"harming\"}]",
+    "image": "/items-icons/Lingering_Potion_Harming.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье исцеления II",
+    "id": "lingering_potion[potion_contents={potion:\"strong_healing\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Healing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье силы II (0:22)",
+    "id": "lingering_potion[potion_contents={potion:\"strong_strength\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье подводного дыхания (2:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_water_breathing\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье водного дыхания (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"water_breathing\"}]",
+    "image": "/items-icons/Lingering_Potion_Water_Breathing.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье черепашьей мощи II (0:05)",
+    "id": "lingering_potion[potion_contents={potion:\"strong_turtle_master\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье черепашьей мощи (0:10)",
+    "id": "lingering_potion[potion_contents={potion:\"long_turtle_master\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье черепашьей мощи (0:05)",
+    "id": "lingering_potion[potion_contents={potion:\"turtle_master\"}]",
+    "image": "/items-icons/Lingering_Potion_Turtle_Master.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье замедления IV (0:05)",
+    "id": "lingering_potion[potion_contents={potion:\"strong_slowness\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье стремительности II (0:22)",
+    "id": "lingering_potion[potion_contents={potion:\"strong_swiftness\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье силы (2:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_strength\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Strength.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье огнестойкости (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"fire_resistance\"}]",
+    "image": "/items-icons/Lingering_Potion_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье стремительности (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"swiftness\"}]",
+    "image": "/items-icons/Lingering_Potion_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье ветрового заряда (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"wind_charged\"}]",
+    "image": "/items-icons/Lingering_Potion_Swiftness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье паутины (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"weaving\"}]",
+    "image": "/items-icons/Lingering_Potion_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье слизи (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"oozing\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье заражения (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"infested\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье слабости (1:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_weakness\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье ночного зрения (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"night_vision\"}]",
+    "image": "/items-icons/Lingering_Potion_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье огнестойкости (2:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_fire_resistance\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Fire_Resistance.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье ночного зрения (2:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_night_vision\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Night_Vision.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье невидимости (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"invisibility\"}]",
+    "image": "/items-icons/Lingering_Potion_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье слабости (0:22)",
+    "id": "lingering_potion[potion_contents={potion:\"weakness\"}]",
+    "image": "/items-icons/Lingering_Potion_Weakness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье невидимости (1:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_invisibility\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Invisibility.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье прыгучести (0:45)",
+    "id": "lingering_potion[potion_contents={potion:\"leaping\"}]",
+    "image": "/items-icons/Lingering_Potion_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье прыгучести (2:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_leaping\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье прыгучести II (0:22)",
+    "id": "lingering_potion[potion_contents={potion:\"strong_leaping\"}]",
+    "image": "/items-icons/Lingering_Potion_Strong_Leaping.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье плавного падения (1:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_slow_falling\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Slow_Falling.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье замедления (1:00)",
+    "id": "lingering_potion[potion_contents={potion:\"long_slowness\"}]",
+    "image": "/items-icons/Lingering_Potion_Long_Slowness.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Оседающее зелье замедления (0:22)",
+    "id": "lingering_potion[potion",
+    "image": "/items-icons/Lingering_Potion.png",
+    "category": "Зелья"
+  },
+  {
+    "name": "Защита I",
+    "id": "enchantment:protection:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Защита II",
+    "id": "enchantment:protection:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Защита III",
+    "id": "enchantment:protection:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Защита IV",
+    "id": "enchantment:protection:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Огнестойкость I",
+    "id": "enchantment:fire_protection:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Огнестойкость II",
+    "id": "enchantment:fire_protection:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Огнестойкость III",
+    "id": "enchantment:fire_protection:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Огнестойкость IV",
+    "id": "enchantment:fire_protection:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Взрывоустойчивость I",
+    "id": "enchantment:blast_protection:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Взрывоустойчивость II",
+    "id": "enchantment:blast_protection:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Взрывоустойчивость III",
+    "id": "enchantment:blast_protection:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Взрывоустойчивость IV",
+    "id": "enchantment:blast_protection:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Защита от снарядов I",
+    "id": "enchantment:projectile_protection:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Защита от снарядов II",
+    "id": "enchantment:projectile_protection:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Защита от снарядов III",
+    "id": "enchantment:projectile_protection:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Защита от снарядов IV",
+    "id": "enchantment:projectile_protection:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Лёгкое падение I",
+    "id": "enchantment:feather_falling:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Лёгкое падение II",
+    "id": "enchantment:feather_falling:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Лёгкое падение III",
+    "id": "enchantment:feather_falling:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Лёгкое падение IV",
+    "id": "enchantment:feather_falling:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Дыхание I",
+    "id": "enchantment:respiration:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Дыхание II",
+    "id": "enchantment:respiration:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Дыхание III",
+    "id": "enchantment:respiration:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Родство с водой I",
+    "id": "enchantment:aqua_affinity:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Шипы I",
+    "id": "enchantment:thorns:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Шипы II",
+    "id": "enchantment:thorns:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Шипы III",
+    "id": "enchantment:thorns:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Глубинный шаг I",
+    "id": "enchantment:depth_strider:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Глубинный шаг II",
+    "id": "enchantment:depth_strider:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Глубинный шаг III",
+    "id": "enchantment:depth_strider:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Ледоход I",
+    "id": "enchantment:frost_walker:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Ледоход II",
+    "id": "enchantment:frost_walker:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Проклятие несъёмности I",
+    "id": "enchantment:binding_curse:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Острота I",
+    "id": "enchantment:sharpness:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Острота II",
+    "id": "enchantment:sharpness:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Острота III",
+    "id": "enchantment:sharpness:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Острота IV",
+    "id": "enchantment:sharpness:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Острота V",
+    "id": "enchantment:sharpness:5",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Небесная кара I",
+    "id": "enchantment:smite:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Небесная кара II",
+    "id": "enchantment:smite:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Небесная кара III",
+    "id": "enchantment:smite:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Небесная кара IV",
+    "id": "enchantment:smite:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Небесная кара V",
+    "id": "enchantment:smite:5",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Бич членистоногих I",
+    "id": "enchantment:bane_of_arthropods:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Бич членистоногих II",
+    "id": "enchantment:bane_of_arthropods:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Бич членистоногих III",
+    "id": "enchantment:bane_of_arthropods:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Бич членистоногих IV",
+    "id": "enchantment:bane_of_arthropods:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Бич членистоногих V",
+    "id": "enchantment:bane_of_arthropods:5",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Отдача I",
+    "id": "enchantment:knockback:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Отдача II",
+    "id": "enchantment:knockback:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Заряд огня I",
+    "id": "enchantment:fire_aspect:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Заряд огня II",
+    "id": "enchantment:fire_aspect:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Добыча I",
+    "id": "enchantment:looting:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Добыча II",
+    "id": "enchantment:looting:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Добыча III",
+    "id": "enchantment:looting:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Разящий клинок I",
+    "id": "enchantment:sweeping_edge:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Разящий клинок II",
+    "id": "enchantment:sweeping_edge:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Разящий клинок III",
+    "id": "enchantment:sweeping_edge:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Эффективность I",
+    "id": "enchantment:efficiency:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Эффективность II",
+    "id": "enchantment:efficiency:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Эффективность III",
+    "id": "enchantment:efficiency:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Эффективность IV",
+    "id": "enchantment:efficiency:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Эффективность V",
+    "id": "enchantment:efficiency:5",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Шёлковое касание I",
+    "id": "enchantment:silk_touch:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Прочность I",
+    "id": "enchantment:unbreaking:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Прочность II",
+    "id": "enchantment:unbreaking:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Прочность III",
+    "id": "enchantment:unbreaking:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Удача I",
+    "id": "enchantment:fortune:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Удача II",
+    "id": "enchantment:fortune:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Удача III",
+    "id": "enchantment:fortune:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Сила I",
+    "id": "enchantment:power:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Сила II",
+    "id": "enchantment:power:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Сила III",
+    "id": "enchantment:power:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Сила IV",
+    "id": "enchantment:power:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Сила V",
+    "id": "enchantment:power:5",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Ударная волна I",
+    "id": "enchantment:punch:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Ударная волна II",
+    "id": "enchantment:punch:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Воспламенение I",
+    "id": "enchantment:flame:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Бесконечность I",
+    "id": "enchantment:infinity:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Морская удача I",
+    "id": "enchantment:luck_of_the_sea:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Морская удача II",
+    "id": "enchantment:luck_of_the_sea:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Морская удача III",
+    "id": "enchantment:luck_of_the_sea:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Приманка I",
+    "id": "enchantment:lure:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Приманка II",
+    "id": "enchantment:lure:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Приманка III",
+    "id": "enchantment:lure:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Починка I",
+    "id": "enchantment:mending:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Проклятие исчезновения I",
+    "id": "enchantment:vanishing_curse:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Верность I",
+    "id": "enchantment:loyalty:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Верность II",
+    "id": "enchantment:loyalty:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Верность III",
+    "id": "enchantment:loyalty:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзатель I",
+    "id": "enchantment:impaling:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзатель II",
+    "id": "enchantment:impaling:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзатель III",
+    "id": "enchantment:impaling:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзатель IV",
+    "id": "enchantment:impaling:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзатель V",
+    "id": "enchantment:impaling:5",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Громовержец I",
+    "id": "enchantment:channeling:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Тягун I",
+    "id": "enchantment:riptide:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Тягун II",
+    "id": "enchantment:riptide:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Тягун III",
+    "id": "enchantment:riptide:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Стремительность душ I",
+    "id": "enchantment:soul_speed:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Стремительность душ II",
+    "id": "enchantment:soul_speed:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Стремительность душ III",
+    "id": "enchantment:soul_speed:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Быстрое подкрадывание I",
+    "id": "enchantment:swift_sneak:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Быстрое подкрадывание II",
+    "id": "enchantment:swift_sneak:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Быстрое подкрадывание III",
+    "id": "enchantment:swift_sneak:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Тройной выстрел I",
+    "id": "enchantment:multishot:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзающая стрела I",
+    "id": "enchantment:piercing:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзающая стрела II",
+    "id": "enchantment:piercing:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзающая стрела III",
+    "id": "enchantment:piercing:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пронзающая стрела IV",
+    "id": "enchantment:piercing:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Быстрая перезарядка I",
+    "id": "enchantment:quick_charge:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Быстрая перезарядка II",
+    "id": "enchantment:quick_charge:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Быстрая перезарядка III",
+    "id": "enchantment:quick_charge:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Плотность I",
+    "id": "enchantment:density:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Плотность II",
+    "id": "enchantment:density:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Плотность III",
+    "id": "enchantment:density:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Плотность IV",
+    "id": "enchantment:density:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Плотность V",
+    "id": "enchantment:density:5",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пролом I",
+    "id": "enchantment:breach:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пролом II",
+    "id": "enchantment:breach:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пролом III",
+    "id": "enchantment:breach:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Пролом IV",
+    "id": "enchantment:breach:4",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Порыв ветра I",
+    "id": "enchantment:wind_burst:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Порыв ветра II",
+    "id": "enchantment:wind_burst:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Порыв ветра III",
+    "id": "enchantment:wind_burst:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Рывок I",
+    "id": "enchantment:lunge:1",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Рывок II",
+    "id": "enchantment:lunge:2",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Рывок III",
+    "id": "enchantment:lunge:3",
+    "image": "/items-icons/Enchanted_Book.png",
+    "category": "Книги"
+  },
+  {
+    "name": "Набор коллекционных карточек - Приключения",
+    "id": "adventures_card_pack_item",
+    "image": "/items-icons/adventures_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Американский сыр",
+    "id": "american_cheese",
+    "image": "/items-icons/american_cheese.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пирог из яблок",
+    "id": "apple_pie",
+    "image": "/items-icons/apple_pie.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пирог из сладких ягод",
+    "id": "berry_pie",
+    "image": "/items-icons/berry_pie.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Чёрный тюбик краски",
+    "id": "black_paint_tube",
+    "image": "/items-icons/black_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Синий тюбик краски",
+    "id": "blue_paint_tube",
+    "image": "/items-icons/paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Синий мелок",
+    "id": "blue_chalk",
+    "image": "/items-icons/blue_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Чёрный мелок",
+    "id": "black_chalk",
+    "image": "/items-icons/black_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Коричневый мелок",
+    "id": "brown_chalk",
+    "image": "/items-icons/brown_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Мелок",
+    "id": "chalk",
+    "image": "/items-icons/chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Бирюзовый мелок",
+    "id": "cyan_chalk",
+    "image": "/items-icons/cyan_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Серый мелок",
+    "id": "gray_chalk",
+    "image": "/items-icons/gray_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Зелйный мелок",
+    "id": "green_chalk",
+    "image": "/items-icons/green_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Голубой мелок",
+    "id": "light_blue_chalk",
+    "image": "/items-icons/light_blue_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Светло-серый мелок",
+    "id": "light_gray_chalk",
+    "image": "/items-icons/light_gray_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Лаймовый мелок",
+    "id": "lime_chalk",
+    "image": "/items-icons/lime_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пурпурный мелок",
+    "id": "magenta_chalk",
+    "image": "/items-icons/magenta_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Оранжевый мелок",
+    "id": "orange_chalk",
+    "image": "/items-icons/orange_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Розовый мелок",
+    "id": "pink_chalk",
+    "image": "/items-icons/pink_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Фиолетовый мелок",
+    "id": "purple_chalk",
+    "image": "/items-icons/purple_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Красный мелок",
+    "id": "red_chalk",
+    "image": "/items-icons/red_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Жёлтый мелок",
+    "id": "yellow_chalk",
+    "image": "/items-icons/yellow_chalk.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Болгарский перец",
+    "id": "bolgarian",
+    "image": "/items-icons/bolgarian.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Усиливающий базилик",
+    "id": "boosting_basil",
+    "image": "/items-icons/boosting_basil.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Коричневый тюбик краски",
+    "id": "brown_paint_tube",
+    "image": "/items-icons/brown_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ведро битума",
+    "id": "bucket_bitumen",
+    "image": "/items-icons/bucket_bitumen.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бургеритто",
+    "id": "burgeritto",
+    "image": "/items-icons/burgeritto.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Капуста",
+    "id": "cabbage",
+    "image": "/items-icons/cabbage.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ключ пьедестала флейтиста",
+    "id": "charmer_vault_key",
+    "image": "/items-icons/charmer_vault_key.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Чизбургер",
+    "id": "cheesburger",
+    "image": "/items-icons/cheesburger.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Кукуруза",
+    "id": "corn",
+    "image": "/items-icons/corn.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ключ пьедестала тотемника",
+    "id": "creeper_vault_key",
+    "image": "/items-icons/creeper_vault_key.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Бирюзовый тюбик краски",
+    "id": "cyan_paint_tube",
+    "image": "/items-icons/cyan_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Алмазный набор коллекционных карточек",
+    "id": "diamond_card_pack_item",
+    "image": "/items-icons/diamond_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Набор коллекционных карточек - Измерения",
+    "id": "dimensions_card_pack_item",
+    "image": "/items-icons/dimensions_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Огненная паприка",
+    "id": "fire_paprika",
+    "image": "/items-icons/fire_paprika.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Пирог из светящихся ягод",
+    "id": "glowberry_pie",
+    "image": "/items-icons/glowberry_pie.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Серый тюбик краски",
+    "id": "gray_paint_tube",
+    "image": "/items-icons/gray_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Зелёное ядро босса",
+    "id": "green_boss_core",
+    "image": "/items-icons/green_boss_core.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Зелёный тюбик краски",
+    "id": "green_paint_tube",
+    "image": "/items-icons/green_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Гамбургер",
+    "id": "hamburger",
+    "image": "/items-icons/hamburger.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Спешная петрушка",
+    "id": "hasty_parsley",
+    "image": "/items-icons/hasty_parsley.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Живящий розмарин",
+    "id": "hearty_rosemary",
+    "image": "/items-icons/hearty_rosemary.png",
+    "category": "Ресурсы"
+  },
+  {
+    "name": "Набор коллекционных карточек - Железо",
+    "id": "iron_card_pack_item",
+    "image": "/items-icons/iron_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Кулич",
+    "id": "kulich",
+    "image": "/items-icons/kulich.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Набор коллекционных карточек - Легендарное улучшение",
+    "id": "legendary_upgrade_card_pack_item",
+    "image": "/items-icons/legendary_upgrade_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Голубой тюбик краски",
+    "id": "light_blue_paint_tube",
+    "image": "/items-icons/light_blue_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Светло-серый тюбик краски",
+    "id": "light_gray_paint_tube",
+    "image": "/items-icons/light_gray_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Лаймовый тюбик краски",
+    "id": "lime_paint_tube",
+    "image": "/items-icons/lime_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пурпурный тюбик краски",
+    "id": "magenta_paint_tube",
+    "image": "/items-icons/magenta_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Набор коллекционных карточек - Механизмы",
+    "id": "mechanisms_card_pack_item",
+    "image": "/items-icons/mechanisms_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Набор коллекционных карточек - Minecraft",
+    "id": "minecraft_card_pack_item",
+    "image": "/items-icons/minecraft_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Моцарелла",
+    "id": "mozzarella",
+    "image": "/items-icons/mozzarella.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Набор коллекционных карточек - MPSMP",
+    "id": "mpsmp_card_pack_item",
+    "image": "/items-icons/mpsmp_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Нотный лист",
+    "id": "note_cast_list",
+    "image": "/items-icons/note_cast_list.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Лук",
+    "id": "onion",
+    "image": "/items-icons/onion.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Оранжевый тюбик краски",
+    "id": "orange_paint_tube",
+    "image": "/items-icons/orange_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Хваторанг I ур.",
+    "id": "pickathrow_item_1",
+    "image": "/items-icons/pickathrow_item.png",
+    "category": "Предметы MP"
+  },
+    {
+    "name": "Хваторанг II ур.",
+    "id": "pickathrow_item_2",
+    "image": "/items-icons/pickathrow_item.png",
+    "category": "Предметы MP"
+  },
+    {
+    "name": "Хваторанг III ур.",
+    "id": "pickathrow_item_3",
+    "image": "/items-icons/pickathrow_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Розовый тюбик краски",
+    "id": "pink_paint_tube",
+    "image": "/items-icons/pink_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пицца",
+    "id": "pizza_cooked",
+    "image": "/items-icons/pizza_cooked.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Флейта",
+    "id": "player_flute_item",
+    "image": "/items-icons/player_flute_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Фиолетовое ядро босса",
+    "id": "purple_boss_core",
+    "image": "/items-icons/purple_boss_core.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Фиолетовый тюбик краски",
+    "id": "purple_paint_tube",
+    "image": "/items-icons/purple_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Набор коллекционных карточек - Редкое улучшение",
+    "id": "rare_upgrade_card_pack_item",
+    "image": "/items-icons/rare_upgrade_card_pack_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Фрагмент рецепта",
+    "id": "recipe_fragment",
+    "image": "/items-icons/recipe_fragment.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Funkmateria)",
+    "id": "record_boss_charmer",
+    "image": "/items-icons/record_boss_charmer.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Dune funk)",
+    "id": "record_boss_sklep",
+    "image": "/items-icons/record_boss_sklep.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Brainworm)",
+    "id": "record_challenge_box",
+    "image": "/items-icons/record_challenge_box.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Kekanova)",
+    "id": "record_kekanova",
+    "image": "/items-icons/record_kekanova.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Lounge)",
+    "id": "record_lounge",
+    "image": "/items-icons/record_lounge.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Memoria)",
+    "id": "record_memoria",
+    "image": "/items-icons/record_memoria.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Sidim)",
+    "id": "record_sidim",
+    "image": "/items-icons/record_sidim.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Пластинка (Erorrs404 - Voyager)",
+    "id": "record_voyager",
+    "image": "/items-icons/record_voyager.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Красный тюбик краски",
+    "id": "red_paint_tube",
+    "image": "/items-icons/red_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Рис",
+    "id": "rice",
+    "image": "/items-icons/rice.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Каменная соль",
+    "id": "salt_spice",
+    "image": "/items-icons/salt_spice.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Посох Склепа",
+    "id": "sklep_staff_item",
+    "image": "/items-icons/sklep_staff_item.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ключ пьедестала склепа",
+    "id": "sklep_vault_key",
+    "image": "/items-icons/sklep_vault_key.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Стэкбургер",
+    "id": "stackburger",
+    "image": "/items-icons/stackburger.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ролл с авокадо",
+    "id": "sushi_avocado",
+    "image": "/items-icons/sushi_avocado.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ролл с икрой",
+    "id": "sushi_caviar",
+    "image": "/items-icons/sushi_caviar.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Ролл с лососем",
+    "id": "sushi_philadelphia",
+    "image": "/items-icons/sushi_philadelphia.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Листья чая",
+    "id": "tea_leaf_item",
+    "image": "/items-icons/tea_leaf_item.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Томат",
+    "id": "tomato",
+    "image": "/items-icons/tomato.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Хлеб из печи",
+    "id": "wheat_bread",
+    "image": "/items-icons/wheat_bread.png",
+    "category": "Расходники"
+  },
+  {
+    "name": "Белый тюбик краски",
+    "id": "white_paint_tube",
+    "image": "/items-icons/white_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Жёлтое ядро босса",
+    "id": "yellow_boss_core",
+    "image": "/items-icons/yellow_boss_core.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Жёлтый тюбик краски",
+    "id": "yellow_paint_tube",
+    "image": "/items-icons/yellow_paint_tube.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с яблоками",
+    "id": "apple_crate_side",
+    "image": "/items-icons/apple_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Блок асфальта",
+    "id": "asphalt_block",
+    "image": "/items-icons/asphalt_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ящик со свёклой",
+    "id": "beetroot_crate_side",
+    "image": "/items-icons/beetroot_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Битуминозный песок",
+    "id": "bitumen_sand",
+    "image": "/items-icons/bitumen_sand.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ящик с болгарским перцем",
+    "id": "bolgarian_crate_side",
+    "image": "/items-icons/bolgarian_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с коричневыми грибами",
+    "id": "brown_mushroom_crate_side",
+    "image": "/items-icons/brown_mushroom_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с капустой",
+    "id": "cabbage_crate_side",
+    "image": "/items-icons/cabbage_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с морковью",
+    "id": "carrot_crate_side",
+    "image": "/items-icons/carrot_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с кукурузой",
+    "id": "corn_crate_side",
+    "image": "/items-icons/corn_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с имбирём",
+    "id": "ginger_crate_side",
+    "image": "/items-icons/ginger_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик со светящимися ягодами",
+    "id": "glow_berries_crate_side",
+    "image": "/items-icons/glow_berries_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Зелёная коробка испытаний",
+    "id": "green_challenge_box_top_closed",
+    "image": "/items-icons/green_challenge_box.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Гипс",
+    "id": "gypsum_rough",
+    "image": "/items-icons/gypsum_rough.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Сприсованный гипс",
+    "id": "gypsum_molded",
+    "image": "/items-icons/gypsum_molded.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Стебель пустотника",
+    "id": "hollow_log_side",
+    "image": "/items-icons/hollow_log.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Известняк",
+    "id": "limestone",
+    "image": "/items-icons/limestone.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный известняк",
+    "id": "limestone_polished",
+    "image": "/items-icons/limestone_polished.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ящик с луком",
+    "id": "onion_crate_side",
+    "image": "/items-icons/onion_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с картофелем",
+    "id": "potato_crate_side",
+    "image": "/items-icons/potato_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Фиолетовая коробка испытаний",
+    "id": "purple_challenge_box_top_closed",
+    "image": "/items-icons/purple_challenge_box.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с красными грибами",
+    "id": "red_mushroom_crate_side",
+    "image": "/items-icons/red_mushroom_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Блок каменной соли",
+    "id": "salt_block",
+    "image": "/items-icons/salt_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Черепица",
+    "id": "shingle_block_texture",
+    "image": "/items-icons/shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Чёрная черепица",
+    "id": "black_shingle_block_texture",
+    "image": "/items-icons/black_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Синяя черепица",
+    "id": "blue_shingle_block_texture",
+    "image": "/items-icons/blue_shigle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Коричневая черепица",
+    "id": "brown_shingle_block_texture",
+    "image": "/items-icons/brown_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Бирюзовая черепица",
+    "id": "cyan_shingle_block_texture",
+    "image": "/items-icons/cyan_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Серая черепица",
+    "id": "gray_shingle_block_texture",
+    "image": "/items-icons/gray_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Зелёная черепица",
+    "id": "green_shingle_block_texture",
+    "image": "/items-icons/green_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Голубая черепица",
+    "id": "light_blue_shingle_block_texture",
+    "image": "/items-icons/light_blue_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Светло-серая черепица",
+    "id": "light_gray_shingle_block_texture",
+    "image": "/items-icons/light_gray_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Лаймовая черепица",
+    "id": "lime_shingle_block_texture",
+    "image": "/items-icons/lime_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Пурпурная черепица",
+    "id": "magenta_shingle_block_texture",
+    "image": "/items-icons/magenta_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Оранжевая черепица",
+    "id": "orange_shingle_block_texture",
+    "image": "/items-icons/orange_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Розовая черепица",
+    "id": "pink_shingle_block_texture",
+    "image": "/items-icons/pink_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Фиолетовая черепица",
+    "id": "purple_shingle_block_texture",
+    "image": "/items-icons/purple_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Красная черепица",
+    "id": "red_shingle_block_texture",
+    "image": "/items-icons/red_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Белая черепица",
+    "id": "white_shingle_block_texture",
+    "image": "/items-icons/white_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Жёлтая черепица",
+    "id": "yellow_shingle_block_texture",
+    "image": "/items-icons/yellow_shingle_block.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Талькохлорит",
+    "id": "soapstone_rough",
+    "image": "/items-icons/soapstone_rough.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Полированный талькохлорит",
+    "id": "soapstone_polished",
+    "image": "/items-icons/soapstone_polished.png",
+    "category": "Блоки"
+  },
+  {
+    "name": "Ящик со сладкими ягодами",
+    "id": "sweet_berries_crate_side",
+    "image": "/items-icons/sweet_berries_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Ящик с помидорами",
+    "id": "tomato_crate_side",
+    "image": "/items-icons/tomato_crate.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Жёлтая коробка испытаний",
+    "id": "yellow_challenge_box_top_closed",
+    "image": "/items-icons/yellow_challenge_box.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Блок опыта",
+    "id": "xp_block",
+    "image": "/items-icons/xp_block.png",
+    "category": "Предметы MP"
+  },
+  {
+    "name": "Кристал опыта",
+    "id": "xp_crystal",
+    "image": "/items-icons/xp_crystal.png",
+    "category": "Предметы MP"
+  }
+]
