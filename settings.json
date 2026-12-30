@@ -1,0 +1,5 @@
+{
+  "TargetFolder": "C:\\Users\\Илья\\Desktop\\admag",
+  "SshKeys": "[{\"Name\":\"FileUpdater\",\"PublicKey\":\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIEfdLb9enceOuSW7wJw/rmh4pglgO9Hq5TnTO8rSVKih FileUpdater\",\"PrivateKeyPath\":\"C:\\\\Users\\\\Илья\\\\AppData\\\\Roaming\\\\FileUpdater\\\\SSHKeys\\\\FileUpdater\",\"OriginalRepoPath\":\"C:\\\\Users\\\\Илья\\\\Desktop\\\\FileUpdater\",\"CreatedAt\":\"2026-08-20 03:32\"},{\"Name\":\"FileUpdater\",\"PublicKey\":\"ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIE+VF3z8VO2kDqWVCQ/ycUeRuFOHMYVN6BFUa5O66m+6 FileUpdater\",\"PrivateKeyPath\":\"C:\\\\Users\\\\Илья\\\\AppData\\\\Roaming\\\\FileUpdater\\\\SSHKeys\\\\FileUpdater_20260820033614\",\"OriginalRepoPath\":\"C:\\\\Users\\\\Илья\\\\Desktop\\\\FileUpdater\",\"CreatedAt\":\"2026-08-20 03:36\"}]",
+  "Projects": "[{\"Name\":\"FileUpdater\",\"Path\":\"C:\\\\Users\\\\Илья\\\\Desktop\\\\FileUpdater\",\"GitStatus\":\"🔗 Git подключен\",\"GitStatusColor\":\"#4CAF50\"},{\"Name\":\"admag\",\"Path\":\"C:\\\\Users\\\\Илья\\\\Desktop\\\\admag\",\"GitStatus\":\"🔗 Git подключен\",\"GitStatusColor\":\"#4CAF50\"}]"
+}
