@@ -1,0 +1,4 @@
+{
+  "c:\\users\\илья\\desktop\\fileupdater": 1,
+  "c:\\users\\илья\\desktop\\admag": 1
+}
